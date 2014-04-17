@@ -12,6 +12,7 @@ Quick Links:
 * **Email contact**: renderdoc@crytek.com
 * **IRC channel**: #renderdoc on freenode
 * **Roadmap/future development**: [Roadmap](Roadmap)
+* **Code dives & explanations**: [Code dives & explanations](Code-Dives)
 
 Downloads
 --------------
