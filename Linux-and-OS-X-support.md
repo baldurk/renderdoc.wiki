@@ -52,3 +52,11 @@ Same as the above, but rather than parallel development of two UIs, we declare t
 1. We lose the rapid development and ease of use of C# if we go for C++. Perhaps there's an alternative to Qt + C++ but I'm not sure I'd want to use anything else - shout up if you think there's an option that's as easy for dev as C# but is cross-platform!
 2. Windows devs no longer get the ease of use of being able to develop on the UI from within visual studio with the form designer etc.
 3. Again speaking from inexperience, I'm not sure that a Qt written UI will match the winforms UI, and so this would lead to a regression in user experience on windows. If we can get close enough then I don't think this is an issue, but it has to be weighed up.
+
+# General Todo
+
+* We use `-Wno-error=format` because of the messed up ecosystem of string formatters that microsoft caused.
+  1. On MSVC %s in a wprintf means wide and %s in a printf means narrow.
+  2. On GCC/clang %s always means narrow, %ls always means wide
+  3. On MSVC %ls is explicitly wide and %hs is explicitly narrow
+  4. Sadly, on GCC/clang %hs throws a -Wformat warning. Currently we use %hs/%ls to be explicit and avoid porting issues, but it causes these warnings.
