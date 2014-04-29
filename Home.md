@@ -13,6 +13,7 @@ Quick Links:
 * **IRC channel**: #renderdoc on freenode
 * **Roadmap/future development**: [Roadmap](Roadmap)
 * **Code dives & explanations**: [Code dives & explanations](Code-Dives)
+* **Test Plan**: [Test Plan](Test Plan)
 
 Downloads
 --------------
