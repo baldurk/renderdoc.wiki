@@ -21,7 +21,7 @@ Downloads
 There are binary releases available, built from the release targets. If you just want to use the program and you ended up here, this is what you want :).
 
 * http://cryengine.com/renderdoc - Official stable installers
-* http://renderdoc.org/autobuild - Automated builds from the master branch, as just zipped folders. *Not available yet, will start once source is released*.
+* http://renderdoc.org/autobuild - Automated builds from the master branch, as just zipped folders.
 
 It's recommended that if you're new you start with the latest official stable installer, and only use the automated builds if you want the bleeding edge, or you want a specific bugfix.
 
