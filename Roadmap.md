@@ -50,6 +50,11 @@ I think all of the tasks here are understandable but let me know if anything is 
   * Add a real autos window that will show registers from the few instructions before/after and their contents. :star: **small task**
   * I'm sure there's a better way to trigger editing shaders from the shader viewer than going back to the pipeline state and clicking edit. It would also be nice to choose edit only the instance of the shader on that drawcall, or globally (currently it's always global).
 
+* Event browser
+  * In the event browser there should be a 'bookmarking' functionality, so you can place bookmarks at a couple of different places in the frame and quickly jump between them. :star: **small task**
+  * The event browser should also have a filter-as-you-type box that will filter the tree down to what is specified, in addition to the existing find box. :star: **small task**
+  * It would be useful to have previous/next drawcall buttons that jump regardless of any markers to whichever is the next drawcall. Also have the ability to choose whether this should apply to only *draw* calls rather than clears and other events.
+
 * General
   * There are many cases where invalid data passed to d3d (out of bounds indexes or lengths, null pointers where it isn't valid etc) aren't being handled robustly. RenderDoc should not crash no matter what the app does, other than things out of its control like driver crashes due to invalid work or GPU load. People use debuggers when they have bugs, not when they have a perfect program. :star: **small task**
   * It would be nice to have a way of triggering captures without needing to be dependent on frame presents. Exposing a couple of functions to start/end a capture is probably the easiest way to do this - there's no specific need for tying captures to presents other than it's convenient and intuitive.
@@ -66,8 +71,6 @@ I think all of the tasks here are understandable but let me know if anything is 
 * Network replay currently doesn't transfer post-shader mesh data at all
 * The mesh rendering for post-shader is currently fairly bespoke for rendering in-place on the drawcall. The mesh renderer should be generic and should just be passed a handle to some vertex data to render with a given configuration. This would allow flat shading etc to be used on post-shader data too.
 * Every time we replay part of a frame, we apply the initial contents of all resources to ensure we have a clean start. For some (many) resources, they haven't changed in the frame at all so this initial contents apply is redundant and wastes time. :star: **small task**
-* In the event browser there should be a 'bookmarking' functionality, so you can place bookmarks at a couple of different places in the frame and quickly jump between them. :star: **small task**
-* The event browser should also have a filter-as-you-type box that will filter the tree down to what is specified, in addition to the existing find box. :star: **small task**
 
 * In situations with memory pressure - this comes up most often on 32bit applications - the overheads from RenderDoc are too high and can cause out of memory problems. There are a lot of options to heavily reduce this pressure, but they mostly trade off memory against performance so it might be best to have these be configurable (perhaps default-enabled for 32bit programs?).
   * Memory overhead primarily comes from a) CPU-side shadow copies of buffers or textures, so that we can skip fetching initial resource contents. b) GPU copies of resources at the start of a frame that might be modified in the frame, so that we can serialise it out at the end of the frame.
