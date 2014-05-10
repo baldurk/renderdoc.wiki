@@ -10,6 +10,8 @@ The main choice to make is the windowing toolkit.
 
 ## Qt
 
+[Qt RenderDoc UI Notes/TODOs/thoughts/etc](QRenderDoc-Notes)
+
 Qt seems the most popular and mature cross-platform UI toolkit. It supports everything that we should need to replicate the renderdoc UI.
 
 Building Qt on windows might need a bit of fiddling, but provided that we make a convention of committing generated C++ files it should only require that people install the Qt libraries/headers to build against, and otherwise everything can be built within visual studio. Modifications to the UI can be done from qt-creator separately if desired.
