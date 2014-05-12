@@ -15,6 +15,7 @@ Things to address/sort/investigate:
 * Need to find out how to set a percentage size for different docking section, like e.g. set the top as 30%. It seems like the sizing of dock contents is defined by the pixel sizes of the contents maybe? Or each widget might need to write custom size hinting code.
 * Serialising layouts in/out, there is a saveState()/restoreState() but I'm not sure how to put custom state saving and restoring into the QDockWidgets.
 * Have to customise the QDockWidget behaviour somehow so that you can double click on a floating window and maximise it instead of re-docking.
+* There seems to be no way of docking to a floating window. When a QDockWidget is floating it can't be docked to in any way by another QDockWidget.
 
 # Scintilla Editor
 
