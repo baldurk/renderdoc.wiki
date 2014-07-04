@@ -3,7 +3,6 @@ Some of these may be easy to implement, I just haven't had a good example to bas
 # Operands
 
 * Groupshared memory
-* Indexable temp registers
 
 # Functions & Flow control instructions
 
