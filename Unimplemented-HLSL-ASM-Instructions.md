@@ -14,10 +14,6 @@ Some of these may be easy to implement, I just haven't had a good example to bas
 # Texture instructions
 
 * [OPCODE_LOD](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447175(v=vs.85).aspx)
-* [OPCODE_GATHER4](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447088(v=vs.85).aspx)
-* [OPCODE_GATHER4_C](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447080(v=vs.85).aspx)
-* [OPCODE_GATHER4_PO](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447084(v=vs.85).aspx)
-* [OPCODE_GATHER4_PO_C](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447082(v=vs.85).aspx)
 * [OPCODE_SAMPLE_POS](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447224(v=vs.85).aspx)
 * [OPCODE_SAMPLE_INFO](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447223(v=vs.85).aspx)
 * OPCODE_EVAL_SNAPPED
