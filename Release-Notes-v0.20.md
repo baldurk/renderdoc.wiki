@@ -1,16 +1,16 @@
-# Changelog
+# Release Notes - v0.20
 
 ## Bugfixes
 
-* I vastly improved the handling of line number information coming out of SPDB chunks in shaders. This means better inlining of HLSL when building with newer FXC versions. ([github issue #32](https://github.com/baldurk/renderdoc/issues/32))
-* When using #line directives I do a much better job of finding the correct source if it's available, and then using that source to inline HLSL. If the original file is attached to the shader debug chunk, it will be preprocessed to fill out the 'fake' files specified by #line directives. ([github issue #31](https://github.com/baldurk/renderdoc/issues/31))
-* Loading layouts could still cause a crash with a race in the mesh viewer if a very large set of geometry was being viewed ([github issue #14](https://github.com/baldurk/renderdoc/issues/14)) 
-* When seeking through a logfile to find the start of a frame capture and skipping chunks, if the buffer window reallocated during reading a chunk this wasn't handled. Lead to a rare crash loading a logfile, more likely the smaller the log is. ([github issue #38](https://github.com/baldurk/renderdoc/issues/38)) 
-* Typeless multisampled textures now have their initial contents saved when detected necessary. ([github issue #43](https://github.com/baldurk/renderdoc/issues/43))
-* In rare cases - I'm not sure what triggered it - when enumerating DLLs in the target process renderdoc would be returned as RENDERDOC.DLL, and so the code would fail to find it. DLL searching is now case-insensitive. ([github issue #25](https://github.com/baldurk/renderdoc/issues/25))
-* Opening a new texture viewer window while a log is open would cause a crash. ([github issue #35](https://github.com/baldurk/renderdoc/issues/35))
-* If a deferred command list had a marker as its very first event, this would cause a crash when loading the log. ([github issue #33](https://github.com/baldurk/renderdoc/issues/33))
-* When creating multiple blend states with equivalent but different descriptors (e.g. blending disabled but different functions), these would be created as unique states and serialised out as unique states, but upon reading the descriptors would be the same and cause overlaps and likely crashes. ([github issue #44](https://github.com/baldurk/renderdoc/issues/44))
+* I vastly improved the handling of line number information coming out of SPDB chunks in shaders. This means better inlining of HLSL when building with newer FXC versions. ([#32](https://github.com/baldurk/renderdoc/issues/32))
+* When using #line directives I do a much better job of finding the correct source if it's available, and then using that source to inline HLSL. If the original file is attached to the shader debug chunk, it will be preprocessed to fill out the 'fake' files specified by #line directives. ([#31](https://github.com/baldurk/renderdoc/issues/31))
+* Loading layouts could still cause a crash with a race in the mesh viewer if a very large set of geometry was being viewed ([#14](https://github.com/baldurk/renderdoc/issues/14)) 
+* When seeking through a logfile to find the start of a frame capture and skipping chunks, if the buffer window reallocated during reading a chunk this wasn't handled. Lead to a rare crash loading a logfile, more likely the smaller the log is. ([#38](https://github.com/baldurk/renderdoc/issues/38)) 
+* Typeless multisampled textures now have their initial contents saved when detected necessary. ([#43](https://github.com/baldurk/renderdoc/issues/43))
+* In rare cases - I'm not sure what triggered it - when enumerating DLLs in the target process renderdoc would be returned as RENDERDOC.DLL, and so the code would fail to find it. DLL searching is now case-insensitive. ([#25](https://github.com/baldurk/renderdoc/issues/25))
+* Opening a new texture viewer window while a log is open would cause a crash. ([#35](https://github.com/baldurk/renderdoc/issues/35))
+* If a deferred command list had a marker as its very first event, this would cause a crash when loading the log. ([#33](https://github.com/baldurk/renderdoc/issues/33))
+* When creating multiple blend states with equivalent but different descriptors (e.g. blending disabled but different functions), these would be created as unique states and serialised out as unique states, but upon reading the descriptors would be the same and cause overlaps and likely crashes. ([#44](https://github.com/baldurk/renderdoc/issues/44))
 * Fix a crash if no input vertices are selected and you click to debug the vertex shader.
 * Fix a crash when there is no mesh data and synced scrolling is enabled.
 * Return the correct contents for structured buffers vs. static resource typed buffers.
