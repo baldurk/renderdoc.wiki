@@ -1,4 +1,4 @@
-# Release Notes - v0.20
+# Changelog
 
 ## Bugfixes
 
@@ -26,13 +26,13 @@
 
 ## Improvements/features/additions
 
-* It's very early days, but I've put in a skeletal framework of OpenGL support. e.g. You can now capture the 'bumpmapping' superbible 6 sample on windows or linux, and replay it on windows and inspect basic things. ([github issue #47](https://github.com/baldurk/renderdoc/issues/47))
+* It's very early days, but I've put in a skeletal framework of OpenGL support. e.g. You can now capture the 'bumpmapping' superbible 6 sample on windows or linux, and replay it on windows and inspect basic things. ([#47](https://github.com/baldurk/renderdoc/issues/47))
 * To support the above, the C++/CLI wrapper DLL was removed in favour of direct P/Invoke from C#.
-* There's an option in the settings window that lets you choose where temporary logs are saved, in case %TEMP% is an inconvenient location. ([github issue #40](https://github.com/baldurk/renderdoc/issues/40))
-* Temporary log filenames no longer append _ for each subsequent capture, they format the filename with the frame number. ([github issue #39](https://github.com/baldurk/renderdoc/issues/39))
-* Applications that rely on the specific refcounts of backbuffer resources when resizing (I saw this in UE4 at least) will now have the same values reported with and without renderdoc. ([github issue #41](https://github.com/baldurk/renderdoc/issues/41))
-* When editing a shader that doesn't have debug information embedded (so no HLSL) the generated stub shader will now include textures, buffers, samplers and constant buffers. ([github issue #13](https://github.com/baldurk/renderdoc/issues/13))
-* While debugging a pixel shader, any discard/clip operations will visibly stop immediately on the instruction, rather than the highlight jumping to the end of the program. ([github issue #45](https://github.com/baldurk/renderdoc/issues/45))
-* There were many problems with the resinfo assembly instruction (equivalent of GetDimensions in HLSL) ([github issue #36](https://github.com/baldurk/renderdoc/issues/36))
+* There's an option in the settings window that lets you choose where temporary logs are saved, in case %TEMP% is an inconvenient location. ([#40](https://github.com/baldurk/renderdoc/issues/40))
+* Temporary log filenames no longer append _ for each subsequent capture, they format the filename with the frame number. ([#39](https://github.com/baldurk/renderdoc/issues/39))
+* Applications that rely on the specific refcounts of backbuffer resources when resizing (I saw this in UE4 at least) will now have the same values reported with and without renderdoc. ([#41](https://github.com/baldurk/renderdoc/issues/41))
+* When editing a shader that doesn't have debug information embedded (so no HLSL) the generated stub shader will now include textures, buffers, samplers and constant buffers. ([#13](https://github.com/baldurk/renderdoc/issues/13))
+* While debugging a pixel shader, any discard/clip operations will visibly stop immediately on the instruction, rather than the highlight jumping to the end of the program. ([#45](https://github.com/baldurk/renderdoc/issues/45))
+* There were many problems with the resinfo assembly instruction (equivalent of GetDimensions in HLSL) ([#36](https://github.com/baldurk/renderdoc/issues/36))
 * Implemented a few more shader debugging instructions, including the double instructions and ld_raw/ld_uav_typed.
 * Float formatter is now used for unorm/snorm type values in the mesh viewer (ie. if they're intended to be *shown* as floats, even if the source data isn't floating point)
