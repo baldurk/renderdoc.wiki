@@ -5,8 +5,8 @@ Testing the UI itself will be more difficult to automate and I'm hoping that as 
 > NOTE: this isn't intended to replace proper thorough testing for a full versioned release, which would have a week or so of stabilisation and testing as much as possible. It's more for being able to put out a beta version each week as an intermediate point between official builds every few months and master HEAD changing every few days.
 
 The tests will fall along two lines:
-1. Capture side - these will involve making targeted tiny demos that, apart from necessary boilerplate, only do one single thing. These should ideally cover as much of the possible use of the API as I can. It can also be an evolving list. "Success" for these tests would pretty much just entail capturing and replaying correctly.
-2. Replay side - these will be a test of the replay and analysis functionality. Either a bespoke-written or a pre-existing public demo will be used, probably a few different demos to expose different functionality. For some tests we'll use the tiny apps from above to test e.g. a particular part of shader debugging. This part will have more 'test' code written, to verify that the different analysis functions work as expected.
+  1. Capture side - these will involve making targeted tiny demos that, apart from necessary boilerplate, only do one single thing. These should ideally cover as much of the possible use of the API as I can. It can also be an evolving list. "Success" for these tests would pretty much just entail capturing and replaying correctly.
+  2. Replay side - these will be a test of the replay and analysis functionality. Either a bespoke-written or a pre-existing public demo will be used, probably a few different demos to expose different functionality. For some tests we'll use the tiny apps from above to test e.g. a particular part of shader debugging. This part will have more 'test' code written, to verify that the different analysis functions work as expected.
 
 Requirements:
 * A framework for auto testing. 
