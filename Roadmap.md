@@ -102,6 +102,7 @@ I think all of the tasks here are understandable but let me know if anything is 
   * Export to OBJ format :star: **small task**
   * Export to FBX :star: **small task**
 * Opening a dds file in the UI should open it as a 'dummy' log to display that texture with all the existing texture controls. :star: **small task**
+* Save textures as jpg/png since dds can be inconvenient for day-to-day use. Use current range black/white points for mapping down HDR images.
 * A proper dedicated MSAA view - at the moment colour buffers do a default resolve and depth buffers show only the first sample, but we should be able to show a zoomed view (perhaps using the pixel context display) that shows each sample individually.
 * Potentially we should support hooking into indirectly launched processes. Either by installing a global hook + filter to look for the desired application, or something else. 
 * Much requested feature - highlighting redundant api calls. We have all the data we need as we already track the pipeline state, so all we need to do is note down per api event whether the pipeline state that it's modifying has changed. Then figure out a [UI to display it](Render-Doctor) in a friendly manner :).
