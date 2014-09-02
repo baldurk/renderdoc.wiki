@@ -14,8 +14,6 @@ Some of these may be easy to implement, I just haven't had a good example to bas
 # Texture instructions
 
 * [OPCODE_LOD](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447175(v=vs.85).aspx)
-* [OPCODE_SAMPLE_POS](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447224(v=vs.85).aspx)
-* [OPCODE_SAMPLE_INFO](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447223(v=vs.85).aspx)
 * [OPCODE_EVAL_SNAPPED](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471394(v=vs.85).aspx)
 * [OPCODE_EVAL_SAMPLE_INDEX](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471395(v=vs.85).aspx)
 * [OPCODE_EVAL_CENTROID](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471394(v=vs.85).aspx)
