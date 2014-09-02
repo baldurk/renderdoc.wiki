@@ -51,3 +51,37 @@ Some of these may be easy to implement, I just haven't had a good example to bas
 * [OPCODE_HS_CONTROL_POINT_PHASE](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447092(v=vs.85).aspx)
 * [OPCODE_HS_FORK_PHASE](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447096(v=vs.85).aspx)
 * [OPCODE_HS_JOIN_PHASE](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447098(v=vs.85).aspx)
+
+# New D3D11.1+ instructions
+
+These are not documented anywhere on the bytecode side, only hlsl side :weary:. Most of them are obvious though.
+
+* [OPCODE_ABORT](http://msdn.microsoft.com/en-us/library/windows/desktop/ff728669(v=vs.85).aspx)
+* OPCODE_DEBUGBREAK - ???
+* OPCODE_DDIV - double divide
+* OPCODE_DFMA - double fused multiply add
+* OPCODE_DRCP - double reciprocal
+* [OPCODE_MSAD](http://msdn.microsoft.com/en-us/library/windows/desktop/hh768927(v=vs.85).aspx)
+* OPCODE_DTOI - double to int
+* OPCODE_DTOU - double to uint
+* OPCODE_ITOD - int to double
+* OPCODE_UTOD - uint to double
+
+Feedback functions (for tiled resources)
+    
+* OPCODE_GATHER4_FEEDBACK
+* OPCODE_GATHER4_C_FEEDBACK
+* OPCODE_GATHER4_PO_FEEDBACK
+* OPCODE_GATHER4_PO_C_FEEDBACK
+* OPCODE_LD_FEEDBACK
+* OPCODE_LD_MS_FEEDBACK
+* OPCODE_LD_UAV_TYPED_FEEDBACK
+* OPCODE_LD_RAW_FEEDBACK
+* OPCODE_LD_STRUCTURED_FEEDBACK
+* OPCODE_SAMPLE_L_FEEDBACK
+* OPCODE_SAMPLE_C_LZ_FEEDBACK
+* OPCODE_SAMPLE_CLAMP_FEEDBACK
+* OPCODE_SAMPLE_B_CLAMP_FEEDBACK
+* OPCODE_SAMPLE_D_CLAMP_FEEDBACK
+* OPCODE_SAMPLE_C_CLAMP_FEEDBACK
+* [OPCODE_CHECK_ACCESS_FULLY_MAPPED](http://msdn.microsoft.com/en-us/library/windows/desktop/dn292083(v=vs.85).aspx)
