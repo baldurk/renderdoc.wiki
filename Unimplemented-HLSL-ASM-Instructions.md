@@ -3,6 +3,7 @@ Some of these may be easy to implement, I just haven't had a good example to bas
 # Operands
 
 * Groupshared memory
+* Texture UAVs
 
 # Functions & Flow control instructions
 
@@ -17,8 +18,18 @@ Some of these may be easy to implement, I just haven't had a good example to bas
 * [OPCODE_EVAL_SAMPLE_INDEX](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471395(v=vs.85).aspx)
 * [OPCODE_EVAL_CENTROID](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471394(v=vs.85).aspx)
 
-# Atomic instructions
+# UAV instructions
 
+* [OPCODE_STORE_UAV_TYPED](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447238(v=vs.85).aspx)
+* [OPCODE_STORE_UAV_RAW](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447236(v=vs.85).aspx)
+* [OPCODE_STORE_UAV_STRUCTURED](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447237(v=vs.85).aspx)
+
+# Atomic/thread instructions
+
+These can all modify groupshared memory as well, as they can be easily implemented once that is implemented.
+However it's also tricky as these opcodes are only relevant when multiple threads can be running in parallel which we don't simulate. They should still work, but they won't work as expected (especially when sync isn't implemented)
+
+* [OPCODE_SYNC](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447241(v=vs.85).aspx) - how to implement this? no threads to sync to.
 * [OPCODE_ATOMIC_AND](http://msdn.microsoft.com/en-us/library/windows/desktop/hh446819(v=vs.85).aspx)
 * [OPCODE_ATOMIC_OR](http://msdn.microsoft.com/en-us/library/windows/desktop/hh446829(v=vs.85).aspx)
 * [OPCODE_ATOMIC_XOR](http://msdn.microsoft.com/en-us/library/windows/desktop/hh446835(v=vs.85).aspx)
