@@ -59,6 +59,12 @@ I think all of the tasks here are understandable but let me know if anything is 
   * There are many cases where invalid data passed to d3d (out of bounds indexes or lengths, null pointers where it isn't valid etc) aren't being handled robustly. RenderDoc should not crash no matter what the app does, other than things out of its control like driver crashes due to invalid work or GPU load. People use debuggers when they have bugs, not when they have a perfect program. :star: **small task**
   * It would be nice to have a way of triggering captures without needing to be dependent on frame presents. Exposing a couple of functions to start/end a capture is probably the easiest way to do this - there's no specific need for tying captures to presents other than it's convenient and intuitive.
 
+* Multisampling
+  * Multisampling handling could stand to be quite improved throughout the program.
+  * There should be a display to show the [individual samples](https://twitter.com/baldurk/status/505454724506984448) in a pixel if you zoom sufficiently
+  * Pixel debugging and history don't work right on multisampled targets
+  * Where relevant, the standard multisampling pattern of offsets is assumed. We should readback from the GPU what the actual pattern is, per (count,quality) combination.
+
 * When marking resources as used, they are marked whenever they are bound at the point of a drawcall, dispatch, etc. This means even a Dispatch will mark VS/PS resources as used, incorrectly. :star: **small task**
 * Within the D3D driver whenever we need to do some operations that will change state we push and pop the entire D3D state vector. If this becomes a bottleneck at any point (either for overlay in-process or in the UI somewhere) there should be a selective push/pop tracker that will only restore the state that's modified (possibly a small subset).
 * Drawcall timers are still not accurate, needs more investigation as to how to get truly reliable timestamps out.
