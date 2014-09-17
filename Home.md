@@ -3,13 +3,14 @@ RenderDoc
 
 Welcome to RenderDoc - a graphics debugger, currently available for D3D11 development on windows. 
 
+Check the README.md for a better introduction.
+
 Quick Links:
 
-* **Homepage**: http://cryengine.com/renderdoc
-* **Forums**: http://crydev.net/renderdoc
+* **Builds/Downloads**: https://renderdoc.org/builds
 * **Documentation**: renderdoc.chm in the build, or http://docs.renderdoc.org/
 * **Tutorials**: There are some video tutorials on Youtube: http://www.youtube.com/user/baldurkarlsson/
-* **Email contact**: renderdoc@crytek.com
+* **Email contact**: baldurk@baldurk.org
 * **IRC channel**: #renderdoc on freenode
 * **Roadmap/future development**: [Roadmap](Roadmap)
 * **Code dives & explanations**: [Code dives & explanations](Code-Dives)
@@ -18,30 +19,11 @@ Quick Links:
 Downloads
 --------------
 
-There are binary releases available, built from the release targets. If you just want to use the program and you ended up here, this is what you want :).
+There are [binary releases](https://renderdoc.org/builds) available, built from the release targets. If you just want to use the program and you ended up here, this is what you want :).
 
-* http://cryengine.com/renderdoc - Official stable installers
-* http://renderdoc.org/autobuild - Automated builds from the master branch, as just zipped folders.
-
-It's recommended that if you're new you start with the latest official stable installer, and only use the automated builds if you want the bleeding edge, or you want a specific bugfix.
-
-Documentation & How to use
---------------
-
-The documentation is included in the builds, and also available here: http://docs.renderdoc.org/. There are some video tutorials on Youtube: http://www.youtube.com/user/baldurkarlsson/
+It's recommended that if you're new you start with the stable builds. Beta builds are available for those who want more regular updates with the latest features and fixes, but might run into some bugs as well. Nightly builds are available every day from master branch here if you need it.
 
 License
 --------------
 
 RenderDoc is released under the MIT license, see LICENSE.md for full text as well as 3rd party library acknowledgements.
-
-Contributing & Development
---------------
-
-Building
---------------
-
-Code Explanation
---------------
-
-These sections coming soon! The source code is still going through the final preparations for public release :).
