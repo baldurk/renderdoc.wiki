@@ -27,12 +27,10 @@ I think all of the tasks here are understandable but let me know if anything is 
   * Compute shaders are simulated in isolation as if only one thread was running. In some cases this assumption is fine, in others it's not. Simulating an entire thread group either lockstep or randomly (to simulate timing issues) is probably not likely to be practical unless the entire simulation is offloaded to the GPU (doable potentially but a lot of work).
 
 * Mesh display
-  * The post-shader mesh data is obtained via stream-out and currently it outputs to triangles/lines topology. This is wasteful in any case where the input has any vertex reuse - we can force the topology to points (at least for the vertex shader) and reuse index data. :star: **small task**
-  * The vertex highlighting should be a toggle not a behaviour that's always (or almost always) on. :star: **small task**
   * We don't display data after the HS. There are many issues with doing this - both actually getting at the data (custom DS with matching signature?) and displaying it sensibly at different frequencies across the mesh.
-  * Other than triangle strips we don't match input vertices to output vertices, this should be supported no matter the topology or set of shaders used.
   * The mesh viewer changes the scroll when moving between draws when it doesn't need to (horizontally, it reverts to the left). It should maintain position as much as possible. :star: **small task**
   * It would be good to have the mesh viewer able to collapse down headers, so that you could look at only the column you're interested in. Better options for highlighting to visually make sense of the giant table of data would be great. :star: **small task**
+  * It would be easy to be able to select the element to use as position instead of guessing based on semantic. Ditto for solid shading texcoords or colours. :star: **small task**
 
 * Texture Viewer
   * The texture viewer doesn't currently allow you to drop more than one texture tab side-by-side. This would be very valuable to compare two textures or view a whole gbuffer, and should be supported.
