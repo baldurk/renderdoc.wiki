@@ -114,9 +114,11 @@ For other maps we do different things based on the type of map or whether we are
 
 If we map `NO_OVERWRITE`, we just mark the resource as GPU dirty and give up - it's not worth the time tracking, and in all likelihood this resource will be given up on anyway as `NO_OVERWRITE` mapped buffers tend to be mapped many times a frame.
 
-We ensure that a CPU copy of the data is available, if necessary by allocating it. This data should always be up to date from whatever has happened earlier - if the data was dirtied by the GPU we don't bother intercepting any Map calls and simply leave this data GPU dirty. We return a copy to this CPU data to the user to modify, while keeping a copy of what the data looked like before the user modified it. *NOTE: this would be a good place to verify Map calls don't have buffer overruns by returning a separate allocation with sentinel values*.
+We ensure that a CPU copy of the data is available, if necessary by allocating it. This data should always be up to date from whatever has happened earlier - if the data was dirtied by the GPU we don't bother intercepting any Map calls and simply leave this data GPU dirty. We return a copy to this CPU data to the user to modify, while keeping a copy of what the data looked like before the user modified it.
 
 When Unmap() is called if the CPU copy was newly allocated, we serialise out an Unmap() chunk to hold this CPU copy, otherwise the CPU copy was naturally updated and we don't create a new chunk at all. For buffers example where the CPU copy always points to the initial data in the creation chunk, this means the creation chunk is now up to date.
+
+If we are verifying Map() calls for buffer overruns (which is a capture option users can enable), we use a separate buffer with sentinel values and check them on Unmap(), rather than returning our CPU copy directly. Currently this means we don't verify any Map() calls that are MAP_NO_OVERWRITE, or come from a deferred context (except below, when capturing). When we're doing this verification, we also disable the "after many updates ignore any maps on this resource" check above, so we intercept every Map().
 
 ##### WRITING_CAPFRAME
 
