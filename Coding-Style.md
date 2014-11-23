@@ -7,6 +7,4 @@ I reserve the right to ask for some reformatting if something bugs me in a pull 
 A few notes:
 
 * Put OS-specific functionality in the relevant OS implementations. Most code should be agnostic.
-* Use wide strings for filenames, text, etc where we want to support unicode.
-  Remember wchar is not a guaranteed size (like size). Currently we serialise wchar strings but we should convert to utf8.
-  Use %hs or %ls where necessary to print strings, never use bare %s or %S as windows' implementation is messed up and it can cause bugs
+* Strings are always UTF-8, everywhere, unless they are wide strings which are only used for windows compatibility. Plain char* byte strings should be used everywhere in non-OS specific code, and are always treated as UTF-8 (never assume a string will be plain ASCII).
