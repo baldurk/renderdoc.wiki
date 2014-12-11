@@ -27,6 +27,7 @@ I'm currently testing as many programs as I can get my hands on to get applicati
 
 * RAGE - uses compatibility functions, not supported.
 * Wolfenstein: The new Order - uses compatibility functions, not supported.
+* The Evil Within - Another id tech 5 game. Pending testing, as I don't own the game.
 * Starbound - captures & replays successfully, windows tested.
 * UE4 - captures & replays successfully, provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows).
 * Tropico 5 - pending testing. I own it, but haven't tested yet.
