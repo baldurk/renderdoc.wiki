@@ -21,7 +21,7 @@ I'm currently testing as many programs as I can get my hands on to get applicati
 
 * g_truc sample pack. Mostly working, except *-texture-pixel-store (some pixel store commands not supported correctly), and several 440- demos that use persistent mapped buffers. Windows and linux tested.
 * Superbible 6 samples. All working, windows and linux tested.
-* bgfx samples. All working aside from [bkaradzic/bgfx#208](https://github.com/bkaradzic/bgfx/issues/208) [bkaradzic/bgfx#209](https://github.com/bkaradzic/bgfx/issues/209). Windows tested.
+* bgfx samples. All working aside from [bkaradzic/bgfx#209](https://github.com/bkaradzic/bgfx/issues/209). Windows tested.
 
 ## Games
 
