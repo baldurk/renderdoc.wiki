@@ -32,3 +32,4 @@ I'm currently testing as many programs as I can get my hands on to get applicati
 * UE4 - captures & replays successfully, provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows).
 * Tropico 5 - pending testing. I own it, but haven't tested yet.
 * Clockwork Empires - pending testing. I don't own this, so can't test yet.
+* Metro Redux - pending testing, [confirmed to be 4.x core](http://www.phoronix.com/scan.php?page=news_item&px=MTc3NjA).
