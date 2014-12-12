@@ -15,11 +15,3 @@ Since it's not really practical to develop two UIs side-by-side, we will be swit
 Details of the new UI are available [on this page](Cross-Platform-UI).
 
 *(see history on this page for the discussion of other options that were dismissed)*.
-
-# General Todo
-
-* We use `-Wno-error=format` because of the messed up ecosystem of string formatters that microsoft caused.
-  1. On MSVC %s in a wprintf means wide and %s in a printf means narrow.
-  2. On GCC/clang %s always means narrow, %ls always means wide
-  3. On MSVC %ls is explicitly wide and %hs is explicitly narrow
-  4. Sadly, on GCC/clang %hs throws a -Wformat warning. Currently we use %hs/%ls to be explicit and avoid porting issues, but it causes these warnings.
