@@ -63,12 +63,12 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 
 ## Games
 
-* RAGE - uses compatibility functions, not supported.
-* Wolfenstein: The new Order - uses compatibility functions, not supported.
-* The Evil Within - Another id tech 5 game. Pending testing, as I don't own the game.
-* Starbound - captures & replays successfully, windows tested.
-* UE4 - captures & replays successfully, provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows).
-* Tropico 5 - pending testing. I own it, but haven't tested yet.
-* Clockwork Empires - captures & replays successfully as of [a974380](https://github.com/baldurk/renderdoc/commit/a974380dfba8da700cc465b78637de32f0f23aaa), windows tested.
-* Metro Redux - pending testing, [confirmed to be 4.x core](http://www.phoronix.com/scan.php?page=news_item&px=MTc3NjA).
-* Planetary Annihilation - pending testing. I own it, but haven't tested yet.
+* **RAGE** - uses compatibility functions, **not supported.**
+* **Wolfenstein: The new Order** - uses compatibility functions, **not supported.**
+* **The Evil Within** - Another id tech 5 game. **Pending testing, as I don't own the game.**
+* **Starbound** - **captures & replays successfully**, windows tested.
+* **UE4** - **captures & replays successfully**, provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows).
+* **Tropico 5** - **captures & replays mostly successfully**, a few minor bugs with UI text.
+* **Clockwork Empires** - **captures & replays successfully** as of [a974380](https://github.com/baldurk/renderdoc/commit/a974380dfba8da700cc465b78637de32f0f23aaa), windows tested.
+* **Metro Redux** - **pending testing**, [confirmed to be 4.x core](http://www.phoronix.com/scan.php?page=news_item&px=MTc3NjA).
+* **Planetary Annihilation** - **captures & replays successfully**, but uses persistent coherent maps so is likely buggy.
