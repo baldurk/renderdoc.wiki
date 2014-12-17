@@ -13,6 +13,7 @@ I'm currently testing as many programs as I can get my hands on to get applicati
 * The mesh viewer might as well not work.
 * Overlays work on simple programs, but will often break (e.g. won't work with separable programs).
 * No shader debugging :).
+* Plenty optimisation, there are a lot of slow functions that could be vastly sped up.
 * Many other things.
 
 # Current hacks/bugs/workarounds
@@ -68,6 +69,6 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 * Starbound - captures & replays successfully, windows tested.
 * UE4 - captures & replays successfully, provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows).
 * Tropico 5 - pending testing. I own it, but haven't tested yet.
-* Clockwork Empires - pending testing. I don't own this, so can't test yet.
+* Clockwork Empires - captures & replays successfully as of [a974380](https://github.com/baldurk/renderdoc/commit/a974380dfba8da700cc465b78637de32f0f23aaa), windows tested.
 * Metro Redux - pending testing, [confirmed to be 4.x core](http://www.phoronix.com/scan.php?page=news_item&px=MTc3NjA).
 * Planetary Annihilation - pending testing. I own it, but haven't tested yet.
