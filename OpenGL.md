@@ -63,12 +63,23 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 
 ## Games
 
-* **RAGE** - uses compatibility functions, **not supported.**
-* **Wolfenstein: The new Order** - uses compatibility functions, **not supported.**
-* **The Evil Within** - Another id tech 5 game. **Pending testing, as I don't own the game.**
-* **Starbound** - **captures & replays successfully**, windows tested.
-* **UE4** - **captures & replays successfully**, provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows).
-* **Tropico 5** - **captures & replays mostly successfully**, a few minor bugs with UI text.
-* **Clockwork Empires** - **captures & replays successfully** as of [a974380](https://github.com/baldurk/renderdoc/commit/a974380dfba8da700cc465b78637de32f0f23aaa), windows tested.
-* **Metro Redux** - **pending testing**, [confirmed to be 4.x core](http://www.phoronix.com/scan.php?page=news_item&px=MTc3NjA).
-* **Planetary Annihilation** - **captures & replays successfully**, but uses persistent coherent maps so is likely buggy.
+### Uses currently unsupported functionality
+
+* **RAGE** - uses compatibility functions, fails to start - possibly due to functions it needs not being returned by renderdoc.
+* **Wolfenstein: The new Order** - uses a couple of compatibility functions and luminance textures, but possibly could be supported (needs more evaluating to see if we could support necessary pre-3.2 functionality).
+
+### Still to test
+
+* **The Evil Within** - Another id tech 5 game. Pending testing, as I don't own the game.
+
+### Captures & replays, some problems
+
+* **Tropico 5** - Captures & replays mostly successfully, a few minor bugs with UI text.
+* **Metro Redux** - captures & replays successfully. Although several errors and problems are encountered, it replays fine. Captured from linux as it's unknown if the opengl back end is usable on windows.
+* **Planetary Annihilation** - captures & replays successfully, but uses persistent coherent maps so is likely buggy.
+
+### Captures & replays, no known problems
+
+* **Starbound** - Tested on windows.
+* **UE4** - captures & replays successfully provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows).
+* **Clockwork Empires** - captures & replays successfully as of [a974380](https://github.com/baldurk/renderdoc/commit/a974380dfba8da700cc465b78637de32f0f23aaa), windows tested.
