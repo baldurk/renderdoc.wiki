@@ -4,6 +4,8 @@ At the moment RenderDoc should support OpenGL 3.2 - 4.4, and some of 4.5 (mostly
 
 Only core profiles of 3.2 and above are supported, so old compatibility features like fixed function, luminance/alpha textures, assembly shaders etc etc are not supported and there are no plans from my side to support anything that far back.
 
+On replay we currently assume a certain amount of hardware and software support - e.g. certain extensions like EXT_dsa are assumed to be present, and we assume we can successfully create a 4.3 context.
+
 I'm currently testing as many programs as I can get my hands on to get application compatibility improved. Then I'm going to improve the replay application as many features and kinds of support are missing.
 
 # To do
