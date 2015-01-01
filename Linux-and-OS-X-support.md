@@ -2,6 +2,8 @@ Linux and OS X support is definitely important, although until now it's not been
 
 As it stands, the core codebase (the renderdoc project) compiles under linux, and OS X support shouldn't be too hard past that I'd hope. The main problem is the UI (and of course more mature OpenGL support but that's platform independent).
 
+Capturing on linux is supported, use renderdoccmd with the --capture parameter. The capture can then be replayed on linux just as a preview with renderdoccmd, and pending a native UI the capture can be copied to windows and loaded in the normal UI. It is possible to replay the capture over the network so it replays on linux, not windows, to replicate any particular driver behaviour - but that's a little fiddly and undocumented at the moment.
+
 Currently the UI is written in C# using winforms. In theory this configuration is supported by [mono](http://www.mono-project.com/Main_Page) on linux and OS X. In practice this won't just magically work and will require some work to support.
 
 The UI code is separated from the main renderdoc project where the guts of the code live, so it really is only the presentation layer that needs to be handled - this at least limits the amount of code that is problematic.
