@@ -1,18 +1,27 @@
 # Current Status
 
-At the moment RenderDoc should support OpenGL 3.2 - 4.4, and some of 4.5 (mostly ARB_dsa isn't supported, but a couple of other things aren't supported). Also persistent mapped buffers a la AZDO aren't supported yet.
+* At the moment RenderDoc should support OpenGL 3.2 - 4.4, and some of 4.5 (mostly ARB_direct_state_access isn't supported, but a couple of other things aren't supported). Also persistent mapped buffers a la AZDO aren't supported yet. Non-coherent persistent mapped buffers might partially work but that remains to be tested.
+  * Eventually we plan to support everything up to 4.5
+* Only core profiles of 3.2 and above are supported, so old compatibility features like fixed function, assembly shaders etc etc are not supported. Where possible, if supporting a compatibility feature is simple (like emulating luminance/intensity/alpha textures with modern formats + texture swizzling) it will be done, but only where it has a small code footprint.
+  * There are no plans at all to support compatibility/old features. Core 3.2 is a hard cutoff in how far back support will ever go.
+* EXT extensions are supported case-by-case depending on ease of implementation and how commonly used they are. Things like EXT_direct_state_access, EXT_texture_compression and other common ones are supported.
+  * RenderDoc modifies the extension glGet* results, so unsupported extensions are not returned to the program. You can see a full list of supported extensions (assuming driver support also, of course) in gl_driver.cpp
+* Vendor extensions probably will not be supported unless there's heavy demand, and will be supported case-by-case if so.
+* On replay we currently assume a certain amount of hardware and software support - e.g. certain extensions like EXT_direct_state_access are assumed to be present, and we assume we can successfully create a 4.3 core context. If this fails no log will open - even a 3.2 log that didn't use those extensions.
+  Likewise we assume that any extensions or functionality used on capture is also present on replay - which may limit log portability.
+  * This may or may not change in future - hardware support for this is widespread, and it's only really software support to worry about. In which case it might not be worth supporting less support on replay - especially since we use 4.3 core features for analysis tools.
 
-Only core profiles of 3.2 and above are supported, so old compatibility features like fixed function, luminance/alpha textures, assembly shaders etc etc are not supported and there are no plans from my side to support anything that far back.
+I'm currently testing as many programs as I can get my hands on to get application compatibility improved. If you have a Core 3.2 application (or even compatibility that mostly only uses core) please test it out and let me know how it goes!
 
-On replay we currently assume a certain amount of hardware and software support - e.g. certain extensions like EXT_dsa are assumed to be present, and we assume we can successfully create a 4.3 context.
-
-I'm currently testing as many programs as I can get my hands on to get application compatibility improved. Then I'm going to improve the replay application as many features and kinds of support are missing.
+Then I'm going to improve the replay application with as many features and kinds of support are missing.
 
 # To do
 
 * As above, persistent mapped buffers and ARB_dsa to complete 4.5 support.
 * Multiple frame capture
-* The mesh viewer might as well not work.
+* Support multiple windows/multiple contexts used simultaneously
+* The mesh viewer might as well not work, very unreliable and crashy.
+* Pipeline state view is not complete or tuned to OpenGL
 * Overlays work on simple programs, but will often break (e.g. won't work with separable programs).
 * No shader debugging :).
 * Plenty optimisation, there are a lot of slow functions that could be vastly sped up.
@@ -59,7 +68,7 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 
 ## Sample packs/tutorials/demos
 
-* g_truc sample pack. Mostly working, except *-texture-pixel-store (some pixel store commands not supported correctly), and several 440- demos that use persistent mapped buffers. Windows and linux tested.
+* g_truc sample pack. Mostly working, except several 440- demos that use persistent mapped buffers. Windows and linux tested.
 * Superbible 6 samples. All working, windows and linux tested.
 * bgfx samples. All working aside from [bkaradzic/bgfx#209](https://github.com/bkaradzic/bgfx/issues/209). Windows tested.
 
@@ -68,7 +77,7 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 ### Uses currently unsupported functionality
 
 * **RAGE** - uses compatibility functions, fails to start - possibly due to functions it needs not being returned by renderdoc.
-* **Wolfenstein: The new Order** - uses a couple of compatibility functions and luminance textures, but possibly could be supported (needs more evaluating to see if we could support necessary pre-3.2 functionality).
+* **Wolfenstein: The new Order** - uses a couple of compatibility functions. A few allowances were made for luminance/alpha/intensity functions, but loading up in game shows completely black (before capturing), so something else is broken.
 
 ### Still to test
 
