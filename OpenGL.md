@@ -1,3 +1,9 @@
+# Platform Support
+
+* Windows support is as complete as it gets, not quite on par with D3D11 yet but approaching it as things improve.
+* Linux support is limited. Capturing is supported only via the renderdoccmd command line tool, and since there is not a native UI you can copy the log to windows and load it there. Network replay is supported but undocumented at the moment.
+* OS X support does not exist yet, but in theory is not far beyond Linux support.
+
 # Current Status
 
 * At the moment RenderDoc should support OpenGL 3.2 - 4.4, and some of 4.5 (mostly ARB_direct_state_access isn't supported, but a couple of other things aren't supported). Also persistent mapped buffers a la AZDO aren't supported yet. Non-coherent persistent mapped buffers might partially work but that remains to be tested.
