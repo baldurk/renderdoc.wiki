@@ -6,12 +6,12 @@
 
 # Current Status
 
-* At the moment RenderDoc should support OpenGL 3.2 - 4.4, and some of 4.5 (mostly ARB_direct_state_access isn't supported, but a couple of other things aren't supported). Also persistent mapped buffers a la AZDO aren't supported yet. Non-coherent persistent mapped buffers might partially work but that remains to be tested.
+* At the moment RenderDoc should support OpenGL 3.2 - 4.4, and most of 4.5 - ARB_direct_state_access is the only exception at the moment. Persistent mapped buffers a la AZDO aren't fully supported yet. Non-coherent persistent mapped buffers might partially work but that remains to be tested.
   * Eventually we plan to support everything up to 4.5
 * Only core profiles of 3.2 and above are supported, so old compatibility features like fixed function, assembly shaders etc etc are not supported. Where possible, if supporting a compatibility feature is simple (like emulating luminance/intensity/alpha textures with modern formats + texture swizzling) it will be done, but only where it has a small code footprint.
   * There are no plans at all to support compatibility/old features. Core 3.2 is a hard cutoff in how far back support will ever go.
 * EXT extensions are supported case-by-case depending on ease of implementation and how commonly used they are. Things like EXT_direct_state_access, EXT_texture_compression and other common ones are supported.
-  * RenderDoc modifies the extension glGet* results, so unsupported extensions are not returned to the program. You can see a full list of supported extensions (assuming driver support also, of course) in gl_driver.cpp
+  * RenderDoc modifies the extension glGet* results, so unsupported extensions are not returned to the program. You can see a full list of supported, planned, and will-not-support extensions (assuming driver support also, of course) in the code.
 * Vendor extensions probably will not be supported unless there's heavy demand, and will be supported case-by-case if so.
 * On replay we currently assume a certain amount of hardware and software support - e.g. certain extensions like EXT_direct_state_access are assumed to be present, and we assume we can successfully create a 4.3 core context. If this fails no log will open - even a 3.2 log that didn't use those extensions.
   Likewise we assume that any extensions or functionality used on capture is also present on replay - which may limit log portability.
@@ -23,7 +23,7 @@ Then I'm going to improve the replay application with as many features and kinds
 
 # To do
 
-* As above, persistent mapped buffers and ARB_dsa to complete 4.5 support.
+* As above, persistent mapped buffers and ARB_direct_state_access to complete 4.5 support.
 * Multiple frame capture
 * Support multiple windows/multiple contexts used simultaneously
 * The mesh viewer might as well not work, very unreliable and crashy.
