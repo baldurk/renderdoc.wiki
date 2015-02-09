@@ -29,6 +29,7 @@ Then I'm going to improve the replay application with as many features and kinds
 * Overlays work on simple programs, but will often break (e.g. won't work with separable programs).
 * No shader debugging :).
 * Plenty optimisation, there are a lot of slow functions that could be vastly sped up.
+* Triple check handling of cubemaps - are they stored inverted in textures compared to usual? (on top of the usual bottom left origin of GL textures)
 * Many other things.
 
 # Current hacks/bugs/workarounds
