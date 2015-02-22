@@ -6,8 +6,7 @@
 
 # Current Status
 
-* At the moment RenderDoc should support OpenGL 3.2 - 4.4, and most of 4.5 - ARB_direct_state_access is the only exception at the moment. Persistent mapped buffers a la AZDO aren't fully supported yet. Non-coherent persistent mapped buffers might partially work but that remains to be tested.
-  * Eventually we plan to support everything up to 4.5
+* At the moment RenderDoc should support almost all of OpenGL 3.2 - 4.5 core. Persistent mapped buffers a la AZDO aren't fully supported yet. Non-coherent persistent mapped buffers might partially work but that remains to be tested.
 * Only core profiles of 3.2 and above are supported, so old compatibility features like fixed function, assembly shaders etc etc are not supported. Where possible, if supporting a compatibility feature is simple (like emulating luminance/intensity/alpha textures with modern formats + texture swizzling) it will be done, but only where it has a small code footprint.
   * There are no plans at all to support compatibility/old features. Core 3.2 is a hard cutoff in how far back support will ever go.
 * EXT extensions are supported case-by-case depending on ease of implementation and how commonly used they are. Things like EXT_direct_state_access, EXT_texture_compression and other common ones are supported.
@@ -23,13 +22,16 @@ Then I'm going to improve the replay application with as many features and kinds
 
 # To do
 
-* As above, persistent mapped buffers and ARB_direct_state_access to complete 4.5 support.
+* As above, persistent mapped buffers is the only remaining feature not supported up to core 4.5.
 * Multiple frame capture
 * Support multiple windows/multiple contexts used simultaneously
 * No shader debugging :).
-* Plenty optimisation, there are a lot of slow functions that could be vastly sped up.
+* Pixel history is unimplemented
+* Listing resource usage (ie. this texture is used here as a framebuffer attachment, here as a texture and here as an image) isn't gathered yet.
+* Plenty of optimisation, there are a lot of slow functions that could be vastly sped up. Likewise the logs are wasteful as there isn't yet proper resource dependency tracking to strip out unused resources.
 * Triple check handling of cubemaps - are they stored inverted in textures compared to usual? (on top of the usual bottom left origin of GL textures)
-* Many other things.
+* Probably many other things, but these are the big ones.
+* Lots of testing and bugfixing, no doubt!
 
 # Current hacks/bugs/workarounds
 
@@ -67,6 +69,8 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 
 * We don't actually check for core vs compatibility profile but just go on assuming only core functionality will be used. This is fine and is a bit more app-compatible, but could run into problems down the line which would require being stricter.
 * We assume that all objects that can be shared are shared - this means every context is assumed to share with every other via some set of connections. There's support in there to potentially handle isolated groups of shared objects, but it's not supported right now.
+* As above, only Core 3.2+ is supported - there are a couple of simple concessions to compatibility mode like using VAO 0 and LUMINANCE textures, but by and large the compatibility profile will not be supported.
+* As above, we assume that the replay application can create a Core 4.3 profile and have available EXT_direct_state_access. This is on top of any extensions used in the captured frame itself.
 
 # Tested support
 
