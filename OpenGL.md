@@ -49,7 +49,7 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
   * Not reported, might be valid.
   * We detect this by creating shared contexts and seeing if glIs<Object> returns true on the shared context for FBOs/VAOs created on the main context. To work around we just treat them as shared objects, like we do for textures etc.
 * On nvidia, copying a D32_S8 texture with glCopyImageSubData can cause extreme problems.
-  * Reported (via email).
+  * Reported (via email 2014/12/05).
   * We can't detect this given the nature of the problems, so for now we don't copy these textures until I can find a workaround.
 * On nvidia at least (not tested the others much) mixing and matching old style glVertexAttrib*Pointer functions and new vertex attrib + vertex buffer binding functions seems buggy.
   * Not reported (need solid repro and at the moment it's just 'in renderdoc').
@@ -60,6 +60,9 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 * AMD throws an error when calling glGetProgramPipelineiv with pname=GL_COMPUTE_SHADER.
   * [Known/reported bug](http://devgurus.amd.com/message/1307133#1307133).
   * We just detect if this query fails on startup, and skip doing it. It's only used to find the program to fetch uniform subroutine values and no-one uses them anyway. If we needed to, we could fetch the program for that stage ourselves from our cached data.
+* On nvidia there are several issues with glClearNamedFramebufferfi. On 32-bit the function actually seems broken as it causes VS to throw an exception that ESP wasn't properly saved, either buggy assembly or wrong calling convention. On either 32 or 64-bit, calling the function can sometimes throw invalid errors.
+  * Reported (via email 2015/02/25).
+  * We always enable the workaround for this one, as it's too risky to leave the buggy behaviour on 32bit.
 
 # Tested support
 
