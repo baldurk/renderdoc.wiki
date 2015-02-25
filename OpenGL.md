@@ -85,11 +85,11 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 
 ### Captures & replays, some problems
 
-* **Tropico 5** - Captures & replays mostly successfully, a few minor bugs with UI text.
 * **Metro Redux** - captures & replays successfully. Although several errors and problems are encountered, it replays fine. Captured from linux as it's unknown if the opengl back end is usable on windows.
 
 ### Captures & replays, no known problems
 
+* **Tropico 5** - Captures & replays successfully, tested on windows.
 * **Starbound** - Tested on windows.
 * **Planetary Annihilation** - captures & replays successfully. Tested on windows.
 * **UE4** - captures & replays successfully provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows). - **Currently UE4 uses coherent persistent maps, which are very slow by their nature. I recommend you disable OpenGL.UBODirectWrite and OpenGL.UseStagingBuffer to bypass persistent map usage.**
