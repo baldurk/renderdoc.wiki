@@ -85,6 +85,7 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 
 ### Captures & replays, no known problems
 
+* **Ogre3D 2.1 Modern GL branch** - Captures & replays successfully, tested on windows.
 * **Tropico 5** - Captures & replays successfully, tested on windows.
 * **Metro Redux** - captures & replays successfully. Captured from linux as it's unknown if the opengl back end is usable on windows.
 * **Starbound** - Tested on windows.
