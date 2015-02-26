@@ -8,7 +8,7 @@
 * Loading a window layout with a restored window wouldn't un-maximise, and wouldn't maximise a floating dockwindow.
 * Stencil read/write masks weren't respected in the stencil test overlay.([#9](https://github.com/baldurk/renderdoc/issues/9))
 * Passing NULL as the output parameter of a Create function to validate the parameters would crash. ([#3](https://github.com/baldurk/renderdoc/issues/3))
-* Several crashes inside Create*Shader() with handling of embedded shader source via the _DEBUG compile flag: handling #line directives, symbols on the final line of source, filenames in SPDB chunks without a path separator, SPDB chunks with multiple sections of line numbers. ([#4[/url]) ([url=https://github.com/baldurk/renderdoc/issues/5]#5](https://github.com/baldurk/renderdoc/issues/4))
+* Several crashes inside Create*Shader() with handling of embedded shader source via the _DEBUG compile flag: handling #line directives, symbols on the final line of source, filenames in SPDB chunks without a path separator, SPDB chunks with multiple sections of line numbers. ([#4](https://github.com/baldurk/renderdoc/issues/4)) ([#5](https://github.com/baldurk/renderdoc/issues/5))
 * Internal shader being compiled referenced a Texture2DMS with 64 bit samples which failed to compile.
 * Speculative fix for a crash when a swapchain fails to successfully return a backbuffer from ::GetBuffer().
 * Crash debugging shaders with the bufinfo opcode (Buffer.GetDimensions), as it was referencing the wrong operand.
