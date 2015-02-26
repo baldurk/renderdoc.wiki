@@ -45,6 +45,7 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 * Doing a glCopyImageSubData on compressed mips less than the block size throws GL_INVALID_VALUE on AMD. I'm not sure based on the spec exactly how you should copy these, but the only sane way seems to be to specify their size in texels even when it's not a whole block size.
   * [Known/reported bug](http://devgurus.amd.com/message/1307132#1307132).
   * Detected by doing a copy on a 1x1 compressed texture and checking for error. If detected we do a slow readback to the CPU and reupload to GPU for those mips. Maybe there's another way to copy on the GPU.
+  * Note that compressed cubemaps also fail to copy properly with this function (possibly a related bug)
 * On some implementations, FBOs or VAOs are shared between contexts. This might not be a bug but just a weird quirk of EXT_framebuffer_object specifying them as shared.
   * Not reported, might be valid.
   * We detect this by creating shared contexts and seeing if glIs<Object> returns true on the shared context for FBOs/VAOs created on the main context. To work around we just treat them as shared objects, like we do for textures etc.
