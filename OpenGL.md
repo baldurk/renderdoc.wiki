@@ -88,8 +88,8 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 
 * **Ogre3D 2.1 Modern GL branch** - Captures & replays successfully, tested on windows.
 * **Tropico 5** - Captures & replays successfully, tested on windows.
-* **Metro Redux** - captures & replays successfully. Captured from linux as it's unknown if the opengl back end is usable on windows.
+* **Metro Redux** - captures & replays successfully. Captured from linux as it's unknown if the opengl back end is usable on windows. Linux captures replay on linux & windows.
 * **Starbound** - Tested on windows.
 * **Planetary Annihilation** - captures & replays successfully. Tested on windows.
-* **UE4** - captures & replays successfully provided UBO and VB direct writes (persistent mapped buffers) are disabled. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows). - **Currently UE4 uses coherent persistent maps, which are very slow by their nature. I recommend you disable OpenGL.UBODirectWrite and OpenGL.UseStagingBuffer to bypass persistent map usage.**
-* **Clockwork Empires** - captures & replays successfully as of [a974380](https://github.com/baldurk/renderdoc/commit/a974380dfba8da700cc465b78637de32f0f23aaa), windows tested.
+* **UE4** - captures & replays successfully. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows). - **Currently UE4 uses coherent persistent maps, which are very slow by their nature. I recommend you disable OpenGL.UBODirectWrite and OpenGL.UseStagingBuffer to bypass persistent map usage.**
+* **Clockwork Empires** - captures & replays successfully, windows tested.
