@@ -80,10 +80,6 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 * **RAGE** - uses compatibility functions, fails to start - possibly due to functions it needs not being returned by renderdoc.
 * **Wolfenstein: The new Order** - uses a couple of compatibility functions. A few allowances were made for luminance/alpha/intensity functions, but loading up in game shows completely black (before capturing), so something else is broken.
 
-### Still to test
-
-* **The Evil Within** - Another id tech 5 game. Pending testing, as I don't own the game.
-
 ### Captures & replays, no known problems
 
 * **Ogre3D 2.1 Modern GL branch** - Captures & replays successfully, tested on windows.
