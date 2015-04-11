@@ -1,14 +1,14 @@
 # Platform Support
 
 * Windows support is as complete as it gets, not quite on par with D3D11 yet but approaching it as things improve.
-* Linux support is limited. Capturing is supported only via the renderdoccmd command line tool, and since there is not a native UI you can copy the log to windows and load it there. Network replay is supported but undocumented at the moment.
+* Linux support is limited. Capturing is supported only via the renderdoccmd command line tool, and since there is not a native UI you can copy the log to windows and load it there. Network replay is supported but undocumented at the moment. A Qt UI is underway.
 * OS X support does not exist yet, but in theory is not far beyond Linux support.
 
 # Current Status
 
 * RenderDoc supports all of OpenGL 3.2 - 4.5 core.
 * Only Core profile 3.2+ is supported - there are a couple of simple concessions to compatibility mode like using VAO 0 and LUMINANCE textures, but by and large the compatibility profile will not be supported.
-* We don't actually check for core vs compatibility profile but just go on assuming only core functionality will be used. This is fine and is a bit more app-compatible, but could run into problems down the line which would require being stricter.
+* If you create your GL context via CreateContextAttribs, I assume that the subsequent rendering is Core compatible (even if you create a compatibility profile). This is to err on the side of being tolerant, but any use of compatibility profile code will break, or at best won't be captured. If you don't use CreateContextAttribs RenderDoc will refuse to capture. This should catch most old GL2 and before programs.
 * We assume that all objects that can be shared are shared - this means every context is assumed to share with every other via some set of connections. There's support in there to potentially handle isolated groups of shared objects, but it's not supported right now.
 * We assume that the replay application can create a Core 4.3 profile and have available EXT_direct_state_access. This is on top of any extensions used in the captured frame itself.
 * EXT extensions are supported case-by-case depending on ease of implementation and how commonly used they are. Things like EXT_direct_state_access, EXT_texture_compression and other common ones are supported.
@@ -20,14 +20,11 @@ I'm currently testing as many programs as I can get my hands on to get applicati
 # To do
 
 * Multiple frame capture - currently once a frame is captured, you need to restart the program to capture again.
-* Support multiple windows/multiple contexts used simultaneously
-* No shader debugging :).
-* Pixel history is unimplemented.
-* Listing resource usage (ie. this texture is used here as a framebuffer attachment, here as a texture and here as an image) isn't gathered yet.
-* Plenty of optimisation, there are a lot of slow functions that could be vastly sped up. Likewise the logs are wasteful as there isn't yet proper resource dependency tracking to strip out unused resources.
-* Triple check handling of cubemaps - are they stored inverted in textures compared to usual? (on top of the usual bottom left origin of GL textures)
-* Probably many other things, but these are the big ones.
-* Lots of testing and bugfixing, no doubt!
+* Multiple windows/multiple contexts used simultaneously.
+* Shader debugging. This will be implemented by compiling GLSL to SPIR-V using glslang, and then debugging SPIR-V. This way the SPIR-V debugging will also be usable for Vulkan captures.
+* Pixel history
+
+There's also plenty of optimisation to do, there are a lot of slow functions that could be vastly sped up. Likewise the logs are wasteful as there isn't yet proper resource dependency tracking to strip out unused resources.
 
 # Current hacks/bugs/workarounds
 
