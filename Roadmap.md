@@ -25,6 +25,7 @@ I think all of the tasks here are understandable but let me know if anything is 
   * [Some ASM instructions & operands aren't implemented yet](Unimplemented-HLSL-ASM-Instructions)
   * No support yet for debugging GS, HS, DS. These shaders have more complex execution patterns than VS, PS, CS as it's not simple input-output. The primary problem to solve here is getting inputs and handling the overall control flow. The core loop of iterating through instructions and emulating them will largely just work.
   * Compute shaders are simulated in isolation as if only one thread was running. In some cases this assumption is fine, in others it's not. Simulating an entire thread group either lockstep or randomly (to simulate timing issues) is probably not likely to be practical unless the entire simulation is offloaded to the GPU (doable potentially but a lot of work).
+  * Per-instruction breakout view highlighting input and output registers.
 
 * Mesh display
   * We don't display data after the HS. There are many issues with doing this - both actually getting at the data (custom DS with matching signature?) and displaying it sensibly at different frequencies across the mesh.
