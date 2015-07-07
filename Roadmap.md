@@ -48,7 +48,6 @@ I think all of the tasks here are understandable but let me know if anything is 
   * I'm sure there's a better way to trigger editing shaders from the shader viewer than going back to the pipeline state and clicking edit. It would also be nice to choose edit only the instance of the shader on that drawcall, or globally (currently it's always global).
 
 * Event browser
-  * In the event browser there should be a 'bookmarking' functionality, so you can place bookmarks at a couple of different places in the frame and quickly jump between them. :star: **small task**
   * The event browser should also have a filter-as-you-type box that will filter the tree down to what is specified, in addition to the existing find box. :star: **small task**
   * It would be useful to have previous/next drawcall buttons that jump regardless of any markers to whichever is the next drawcall. Also have the ability to choose whether this should apply to only *draw* calls rather than clears and other events.
 
@@ -56,7 +55,6 @@ I think all of the tasks here are understandable but let me know if anything is 
   * There are many cases where invalid data passed to d3d (out of bounds indexes or lengths, null pointers where it isn't valid etc) aren't being handled robustly. RenderDoc should not crash no matter what the app does, other than things out of its control like driver crashes due to invalid work or GPU load. People use debuggers when they have bugs, not when they have a perfect program. :star: **small task**
 
 * Multisampling
-  * There should be a display to show the [individual samples](https://twitter.com/baldurk/status/505454724506984448) in a pixel if you zoom sufficiently
   * Where relevant, the standard multisampling pattern of offsets is assumed. We should readback from the GPU what the actual pattern is, per (count,quality) combination.
 
 * When marking resources as used, they are marked whenever they are bound at the point of a drawcall, dispatch, etc. This means even a Dispatch will mark VS/PS resources as used, incorrectly. :star: **small task**
