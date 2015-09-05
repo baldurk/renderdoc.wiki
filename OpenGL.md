@@ -19,12 +19,11 @@ I'm currently testing as many programs as I can get my hands on to get applicati
 
 # To do
 
-* Multiple frame capture - currently once a frame is captured, you need to restart the program to capture again.
-* Multiple windows/multiple contexts used simultaneously.
+* Multiple contexts used simultaneously on different threads.
 * Shader debugging. This will be implemented by compiling GLSL to SPIR-V using glslang, and then debugging SPIR-V. This way the SPIR-V debugging will also be usable for Vulkan captures.
 * Pixel history
 
-There's also plenty of optimisation to do, there are a lot of slow functions that could be vastly sped up. Likewise the logs are wasteful as there isn't yet proper resource dependency tracking to strip out unused resources.
+There's also plenty of optimisation to do, there are a lot of slow functions that could be vastly sped up. 
 
 # Current hacks/bugs/workarounds
 
