@@ -30,6 +30,7 @@ I think all of the tasks here are understandable but let me know if anything is 
 * Mesh display
   * We don't display data after the HS. There are many issues with doing this - both actually getting at the data (custom DS with matching signature?) and displaying it sensibly at different frequencies across the mesh.
   * It would be good to have the mesh viewer able to collapse down headers, so that you could look at only the column you're interested in. Better options for highlighting to visually make sense of the giant table of data would be great. :star: **small task**
+  * The mesh picking currently just finds the closest vertex to the cursor and breaks ties with the vertex ID. It would be better to see which triangle was intersected by the cursor and pick the vertex on that triangle.
 
 * Texture Viewer
   * The texture viewer doesn't currently allow you to drop more than one texture tab side-by-side. This would be very valuable to compare two textures or view a whole gbuffer, and should be supported.
