@@ -12,7 +12,6 @@ I think all of the tasks here are understandable but let me know if anything is 
 
 * [OpenGL](OpenGL)
 * [DirectX 9](DirectX9)
-* [Other APIs](Other-API-and-platform-support)
 
 ## Platforms
 
