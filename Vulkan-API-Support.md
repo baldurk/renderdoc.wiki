@@ -18,10 +18,6 @@ RenderDoc supports Vulkan 1.0 and any core extensions (such as the WSI extension
 
 # To do
 
-* Stepping through individual draws inside vkCmdExecuteCommands and multi-draw vkCmdDrawIndirect
 * Shader debugging
 * Pixel history
-* Vertex picking
-* Custom visualisation shaders in texture viewer
-* Edit & replace of shaders in the capture
 * Geometry/tessellation shader output display in the mesh output pane
