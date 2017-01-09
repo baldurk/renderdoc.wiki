@@ -13,7 +13,7 @@ I think all of the tasks here are understandable but let me know if anything is 
 * [Vulkan](Vulkan-API-Support)
 * [OpenGL](OpenGL)
 * [DirectX 9](DirectX9)
-* DirectX 12 - planned but not started.
+* DirectX 12
 
 ## Platforms
 
