@@ -4,7 +4,7 @@ There is a [issue](https://github.com/baldurk/renderdoc/issues/494) currently tr
 
 Larger tasks still remaining (there might be some overlap with the above issue), largely a list of which panels remain to be completed:
 
-* [ ] Buffer Viewer
+* [x] Buffer Viewer
 * [ ] Statistics Viewer
 * [ ] Pixel History view
 * [ ] Shader Debugging
