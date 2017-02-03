@@ -13,6 +13,6 @@ Larger tasks still remaining (there might be some overlap with the above issue),
 * [ ] Remote host support
 * [ ] Options window
 * [ ] Python scripting
-* [ ] Debug message list
+* [x] Debug message list
 
 Once these have been checked off then the UI will be more or less feature complete, and the issue above will list remaining polish tasks.
