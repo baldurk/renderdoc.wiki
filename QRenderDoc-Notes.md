@@ -11,7 +11,7 @@ Larger tasks still remaining (there might be some overlap with the above issue),
 * [ ] Shader Editing
 * [ ] Decide whether or not to replicate the timeline bar or rewrite from scratch at a later date.
 * [ ] Remote host support
-* [ ] Options window
+* [x] Options window
 * [ ] Python scripting
 * [x] Debug message list
 
