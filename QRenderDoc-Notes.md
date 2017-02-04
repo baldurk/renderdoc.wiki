@@ -6,13 +6,15 @@ Larger tasks still remaining (there might be some overlap with the above issue),
 
 * [x] Buffer Viewer
 * [x] Statistics Viewer
-* [ ] Pixel History view
-* [ ] Shader Debugging
-* [ ] Shader Editing
-* [ ] Decide whether or not to replicate the timeline bar or rewrite from scratch at a later date.
-* [ ] Remote host support
 * [x] Options window
-* [ ] Python scripting
 * [x] Debug message list
+* [ ] Shader Editing
+* [ ] Remote host support
+* [ ] Shader Debugging
+* [ ] Pixel History view
+
+The timeline bar _won't_ be replicated initially, as it needs a careful rethink and rewrite.
+
+Similarly, Python scripting will be deferred to allow time for proper construction of a python API for scripts, and Qt integration.
 
 Once these have been checked off then the UI will be more or less feature complete, and the issue above will list remaining polish tasks.
