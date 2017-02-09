@@ -9,9 +9,9 @@ Larger tasks still remaining (there might be some overlap with the above issue),
 * [x] Options window
 * [x] Debug message list
 * [x] Remote host support
+* [x] Pixel History view
 * [ ] Shader Editing
 * [ ] Shader Debugging
-* [ ] Pixel History view
 
 The timeline bar _won't_ be replicated initially, as it needs a careful rethink and rewrite.
 
