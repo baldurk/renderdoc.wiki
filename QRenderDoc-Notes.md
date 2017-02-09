@@ -8,8 +8,8 @@ Larger tasks still remaining (there might be some overlap with the above issue),
 * [x] Statistics Viewer
 * [x] Options window
 * [x] Debug message list
+* [x] Remote host support
 * [ ] Shader Editing
-* [ ] Remote host support
 * [ ] Shader Debugging
 * [ ] Pixel History view
 
