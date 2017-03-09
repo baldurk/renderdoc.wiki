@@ -1,7 +1,6 @@
 # Platform Support
 
-* Windows support is as complete as it gets, not quite on par with D3D11 yet but approaching it as things improve.
-* Linux support is limited. Capturing is supported only via the renderdoccmd command line tool, and since there is not a native UI you can copy the log to windows and load it there. Network replay is supported but undocumented at the moment. A Qt UI is underway.
+* Windows and linux support is as complete as it gets, not quite on par with D3D11 yet but approaching it as things improve.
 * OS X support does not exist yet, but in theory is not far beyond Linux support.
 
 # Current Status
