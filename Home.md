@@ -5,17 +5,6 @@ Welcome to RenderDoc - a graphics debugger, currently available for Vulkan, D3D1
 
 Check the README.md for a better introduction.
 
-Quick Links:
-
-* **Builds/Downloads**: https://renderdoc.org/builds
-* **Documentation**: renderdoc.chm in the build, or https://renderdoc.org/docs
-* **Tutorials**: There are some video tutorials on Youtube: http://www.youtube.com/user/baldurkarlsson/
-* **Email contact**: baldurk@baldurk.org
-* **IRC channel**: #renderdoc on freenode
-* **Roadmap/future development**: [Roadmap](Roadmap)
-* **Code dives & explanations**: [Code dives & explanations](Code-Dives)
-* **Test Plan**: [Test Plan](Test Plan)
-
 Downloads
 --------------
 
