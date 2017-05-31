@@ -8,7 +8,7 @@ RenderDoc supports debugging Vulkan applications on Android by using the layer i
 
 ## Getting started
 
-Download a release or nightly build for your host OS from the [Builds page](https://renderdoc.org/builds). Android bits will be in <code class="docutils literal"><span class="pre">android</span></code> directory.
+Download a nightly build for your host OS from the [Builds page](https://renderdoc.org/builds). Android bits will be in <code class="docutils literal"><span class="pre">android</span></code> directory.
 
 Or, you can build from source for each platform by following the (soon to be posted) steps on [github](https://github.com/baldurk/renderdoc/blob/master/CONTRIBUTING.md).
 
