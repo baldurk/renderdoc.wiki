@@ -66,6 +66,7 @@ adb install -r --abi <target abi> game.apk
    * Check that your device is listed using <code class="docutils literal"><span class="pre">adb devices</span></code>
 3. Restart the RenderDoc UI.
 4. Your device will be automatically listed in the Remote Hosts menu in the bottom left. It will appear Offline until the following step.
+5. Start the RenderDoc server by clicking on <code class="docutils literal"><span class="pre">Tools -> Start Android Remote Server</span></code>. You have to keep the device unlocked to make sure you see the popup, see below for more details
 6. Check your device's screen and <code class="docutils literal"><span class="pre">Allow</span></code> RenderDocCmd to access files on your device.
    * This is required to store capture files on <code class="docutils literal"><span class="pre">/sdcard/</span></code>
 7. Change your current Replay Context to your device using the bottom left menu, which should now show your device as Online.
