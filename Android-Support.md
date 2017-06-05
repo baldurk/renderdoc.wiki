@@ -86,6 +86,8 @@ adb install -r --abi <target abi> game.apk
 * If you see <code class="docutils literal"><span class="pre">No API detected</span></code> error in the UI:
   * Be sure to launch the application via the RenderDoc "Capture Executable" tab, rather than try to attach to an application that is already running.
 
+### Avoiding timeouts on certain games
+* Navigate to <code class="docutils literal"><span class="pre">Tools -> Options -> Android</span></code> and set <code class="docutils literal"><span class="pre">Max Connection Timeout</span></code> to 60. The reason for that is because on some games, e.g. HIT, the Vulkan instance takes a long time to initialize (i.e. more than 30 seconds) 
 # OpenGL ES
 
 Support for debugging OpenGL ES on Android is in early stages, but you can give them a try:
