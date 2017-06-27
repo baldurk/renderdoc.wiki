@@ -64,16 +64,14 @@ adb install -r --abi <target abi> game.apk
 2. Connect your Android device and look for <code class="docutils literal"><span class="pre">"Allow USB debugging?"</span></code> on its screen. Click <code class="docutils literal"><span class="pre">OK</span></code>
    * You may need to enable Developer Mode for this prompt to appear.
    * Check that your device is listed using <code class="docutils literal"><span class="pre">adb devices</span></code>
-3. Restart the RenderDoc UI.
-4. Your device will be automatically listed in the Remote Hosts menu in the bottom left. It will appear Offline until the following step.
-5. Start the RenderDoc server by clicking on <code class="docutils literal"><span class="pre">Tools -> Start Android Remote Server</span></code>. You have to keep the device unlocked to make sure you see the popup, see below for more details
-6. Check your device's screen and <code class="docutils literal"><span class="pre">Allow</span></code> RenderDocCmd to access files on your device.
+3. Start the RenderDoc server by clicking on <code class="docutils literal"><span class="pre">Tools -> Manage Remote Servers</span></code>. Find the device you want to target, and click <code class="docutils literal"><span class="pre">Run Server</span></code>.  Once it has started, close the menu.
+4. Check your device's screen and <code class="docutils literal"><span class="pre">Allow</span></code> RenderDocCmd to access files on your device.
    * This is required to store capture files on <code class="docutils literal"><span class="pre">/sdcard/</span></code>
-7. Change your current Replay Context to your device using the bottom left menu, which should now show your device as Online.
-8. In the capture executable tab, there is a button on the right of <code class="docutils literal"><span class="pre">Executable Path</span></code> that lets you select an installed Android package for capture.
-9. Select your package and press the <code class="docutils literal"><span class="pre">Launch</span></code> button in the bottom right of the tab to start the package on the device.
-10. If everything went successfully, a new tab will open with a button to Trigger captures.
-11. If any of these operations failed, (e.g. you dont have the RenderDocCmd.apk installed), you can see adb command output in <code class="docutils literal"><span class="pre">Help &gt; View Diagnostic Log File</span></code>
+5. Change your current Replay Context to your device using the bottom left menu, which should now show your device as Online.
+6. In the capture executable tab, there is a button on the right of <code class="docutils literal"><span class="pre">Executable Path</span></code> that lets you select an installed Android package for capture.
+7. Select your package and press the <code class="docutils literal"><span class="pre">Launch</span></code> button in the bottom right of the tab to start the package on the device.
+8. If everything went successfully, a new tab will open with a button to Trigger captures.
+9. If any of these operations failed, (e.g. you dont have the RenderDocCmd.apk installed), you can see adb command output in <code class="docutils literal"><span class="pre">Help &gt; View Diagnostic Log File</span></code>
 
 ## Troubleshooting
 
