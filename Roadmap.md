@@ -103,5 +103,4 @@ I think all of the tasks here are understandable but let me know if anything is 
 * Editing state & resources. The whole pipeline state should be editable, both in terms of changing the state at a given drawcall, as well as (where relevant) changing a property across the whole frame.
   * Extremely basic support for this already exists, in terms of replacing a shader across the shader with an edited shader.
   * This shouldn't just be limited to changing a fixed function property of the pipeline, you should also be able to bind different resources to different slots, or even bring in a resource that didn't exist then load it up and bind it.
-* Currently the shader viewer will show hlsl if available, and D3D bytecode. Where possible it would be nice to also display IHV-specific IL or asm. I think the only relevant & available instance of this is AMD IL and GCN ISA bytecode, but it would be great to support in general.
 * A RenderDoc API could expose [extremely powerful features](Attaching-to-running-programs), and provide better ways for games and engines to integrate with RenderDoc if they wish, beyond existing functionality like perf markers or resource names.
