@@ -21,6 +21,6 @@ To obtain the DLL, follow these steps:
 
 # Local builds
 
-If you build locally you won't have the plugins available so your disassembly won't work properly. You can either copy in the folder from a distribution, or download https://renderdoc.org/plugins.zip and unzip it to the root of your git checkout to get all the latest plugins. Note this zip is only guaranteed to work for the latest RenderDoc version, but likely it will work for many previous versions.
+If you build locally you won't have the plugins available so your disassembly won't work properly. You can either copy in the folder from a distribution, or download https://renderdoc.org/plugins.zip and unzip it to the root of your git checkout to get all the latest plugins. Note this zip is only guaranteed to work for the latest RenderDoc version, but likely it will work for many previous versions. Linux users will have to make the files in the linux plugin folder executable.
 
 This provides folders `plugins-win32/`, `plugins-win64/` and `plugins-linux64/`. On windows the dist.sh script will place these into the right location for distribution, and any local builds should pick these up too.
