@@ -24,20 +24,20 @@ In order to capture APIs from a package, the APK needs to be compiled with the f
 It also must contain the RenderDoc Vulkan layer. You must provide the layer for the ABI you are going to target, or the layer will not be loaded, i.e.:
 
 ```
- $ jar tf game.apk | grep libVkLayer_RenderDoc
- lib/armeabi-v7a/libVkLayer_RenderDoc.so
- lib/arm64-v8a/libVkLayer_RenderDoc.so
- lib/x86/libVkLayer_RenderDoc.so
- lib/x86_64/libVkLayer_RenderDoc.so
- lib/mips/libVkLayer_RenderDoc.so
- lib/mips64/libVkLayer_RenderDoc.so
+ $ jar tf game.apk | grep libVkLayer_GLES_RenderDoc
+ lib/armeabi-v7a/libVkLayer_GLES_RenderDoc.so
+ lib/arm64-v8a/libVkLayer_GLES_RenderDoc.so
+ lib/x86/libVkLayer_GLES_RenderDoc.so
+ lib/x86_64/libVkLayer_GLES_RenderDoc.so
+ lib/mips/libVkLayer_GLES_RenderDoc.so
+ lib/mips64/libVkLayer_GLES_RenderDoc.so
 ```
 
 You can add the layer to your APK in many ways. One easy way is using <code class="docutils literal"><span class="pre">aapt</span></code>, which can be downloaded using Android Studio.
 
 ```
-aapt add game.apk lib/armeabi-v7a/libVkLayer_RenderDoc.so
-aapt add game.apk lib/arm64-v8a/libVkLayer_RenderDoc.so
+aapt add game.apk lib/armeabi-v7a/libVkLayer_GLES_RenderDoc.so
+aapt add game.apk lib/arm64-v8a/libVkLayer_GLES_RenderDoc.so
 ```
 
 You may also need to re-sign your APK in order to install it.  The following steps provide an example of signing with a debug key:
