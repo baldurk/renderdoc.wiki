@@ -2,6 +2,8 @@
 
 From recent versions (at least v0.35 and above) RenderDoc supports fetching GCN ISA for shaders on all platforms and APIs, with some caveats.
 
+This uses components from [AMD's RGA](https://github.com/GPUOpen-Tools/RGA) which provides a standalone tool and front-end to perform the same task outside of RenderDoc.
+
 * Vulkan - users of Vulkan get the best experience, it will work on all platforms without any hardware or driver requirements.
 * D3D11 and D3D12 - if you have the AMD driver installed on your system, then this should work as-is. Otherwise you can make it work without an installed AMD driver or graphics card, but you need to follow the steps below as currently the driver DLL cannot be distributed with RenderDoc.
 * OpenGL - unfortunately the OpenGL support requires an actively loaded AMD driver. This won't work if you are using another IHV, or if you're using e.g. the open source mesa driver. This is not something I can fix in RenderDoc, it is a restriction from the AMD provided disassembler.
