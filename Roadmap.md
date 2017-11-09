@@ -38,7 +38,6 @@ I think all of the tasks here are understandable but let me know if anything is 
 
 * API view
   * The callstack pane splitter doesn't drag up from the bottom, you have to double click it (because that's how the underlying control works). :star: **small task**
-  * At the moment the data in the API view is just the text-serialised form of the function calls, so isn't very useful or programmatically usable. The data should be in a machine format so that we can do things like link resources to the pipeline state etc.
 
 * Timeline bar
   * The current texture usage bar is good but could be expanded to be able to show the dependencies and dependents for a drawcall (ie. anything that uses as input the outputs of this draw, or vice-versa, and recursively).
