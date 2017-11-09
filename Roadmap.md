@@ -64,19 +64,6 @@ I think all of the tasks here are understandable but let me know if anything is 
   * For the network specifically, I suspect that caching contents locally on each end and transferring only the delta to a rect/region that has changed would speed things up. For drawing small objects without much screen coverage this could change the data that needs to be transferred by an order of magnitude.
 * Every time we replay part of a frame, we apply the initial contents of all resources to ensure we have a clean start. For some (many) resources, they haven't changed in the frame at all so this initial contents apply is redundant and wastes time. :star: **small task**
 
-* In situations with memory pressure - this comes up most often on 32bit applications - the overheads from RenderDoc are too high and can cause out of memory problems. There are a lot of options to heavily reduce this pressure, but they mostly trade off memory against performance so it might be best to have these be configurable (perhaps default-enabled for 32bit programs?).
-  * Memory overhead primarily comes from a) CPU-side shadow copies of buffers or textures, so that we can skip fetching initial resource contents. b) GPU copies of resources at the start of a frame that might be modified in the frame, so that we can serialise it out at the end of the frame.
-  * To combat (a) we can place a memory limit on shadow copies and start kicking buffers out and falling back to lazily fetching the contents at frame start.
-  * We also store a lot of chunks with CPU-side data e.g. for maps and updates such. These chunks can likewise be kicked out if necessary to save space and fetched lazily.
-  * As an alternative to kicking out data, if it proves a valuable tradeoff, would be to serialise out data to disk that might be used, and bring it back in later to merge into the final capture file. This means more disk I/O but depending on the OS there might be kernel operations to make file-to-file shifting data efficient.
-  * Potentially with the above, (b) becomes even worse as we need to lazily fetch even more data. Since we don't know which data we need to fetch before the frame we need to be conservative and save it all, but instead of keeping these copies as GPU objects we can copy them out to CPU memory immediately and save them to disk. This would be quite a hit, but means you only need perhaps only enough memory free to copy the largest resource - perhaps less if you do partial copies out of GPU memory.
-  * At the moment we have the whole capture file in memory (in chunks) before flushing, but this is purely for convenience and doesn't need to happen at all.
-
-* Replay UI improvements
-  * There's basically been no optimisation done so there's a ton of low hanging fruit here. I don't want to put much down as really profiling needs to happen first before any optimisation.
-  * One algorithmic thing that can change is that when moving forward in the frame, we should be able to just replay the parts that we're advancing by, rather than always replaying from the start of the frame.
-  * To expand on this, we could do something similar going backwards if we saved snapshots of state+resource contents at different parts of the frame so we can efficiently rewind to it then replay just the delta. This could work if you detected passes and saved out only the couple of render targets that are changing in that pass, and make a snapshot/checkpoint at the start of the pass.
-
 ## New Features
 
 * [Profiling](Profiling)
