@@ -51,13 +51,9 @@ I think all of the tasks here are understandable but let me know if anything is 
   * The event browser should also have a filter-as-you-type box that will filter the tree down to what is specified, in addition to the existing find box. :star: **small task**
   * It would be useful to have previous/next drawcall buttons that jump regardless of any markers to whichever is the next drawcall. Also have the ability to choose whether this should apply to only *draw* calls rather than clears and other events.
 
-* General
-  * There are many cases where invalid data passed to d3d (out of bounds indexes or lengths, null pointers where it isn't valid etc) aren't being handled robustly. RenderDoc should not crash no matter what the app does, other than things out of its control like driver crashes due to invalid work or GPU load. People use debuggers when they have bugs, not when they have a perfect program. :star: **small task**
-
 * Multisampling
   * Where relevant, the standard multisampling pattern of offsets is assumed. We should readback from the GPU what the actual pattern is, per (count,quality) combination.
 
-* When marking resources as used, they are marked whenever they are bound at the point of a drawcall, dispatch, etc. This means even a Dispatch will mark VS/PS resources as used, incorrectly. :star: **small task**
 * Within the D3D driver whenever we need to do some operations that will change state we push and pop the entire D3D state vector. If this becomes a bottleneck at any point (either for overlay in-process or in the UI somewhere) there should be a selective push/pop tracker that will only restore the state that's modified (possibly a small subset).
 * Drawcall timers are still not accurate, needs more investigation as to how to get truly reliable timestamps out.
 * It would be good to expose the existing functionality to get texture data back - probably with an option to have it block-decompressed for you. This would be useful for automated use of RenderDoc - both for end users and for testing during dev.
