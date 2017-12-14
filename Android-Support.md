@@ -1,98 +1,83 @@
-RenderDoc contains early support for Android for both Vulkan and OpenGL ES.  It requires a few manual steps, but is working well and will continue to get better as we add more first class support for it.
+> #### Android support is still not final, and is only supported on the `v1.x` branch. Update to code after 78890e9c on 2017-12-14 for the best experience.
 
-Android is supported by using Remote Contexts to debug applications on your device from a host computer, similar to using a network connection, but talking over adb.
+RenderDoc contains support for Android for both Vulkan and OpenGL ES. It requires a couple of extra steps more than capturing on a desktop.
 
-# Vulkan
+Feedback is welcome and if you run into any problems please [open an issue](https://github.com/baldurk/renderdoc/issues/new).
 
-RenderDoc supports debugging Vulkan applications on Android by using the layer infrastructure.
+# Quick Start
 
-## Getting started
+Android is supported by using Remote Contexts to debug applications on your device from a host computer. To begin, look at the bottom left of the normal RenderDoc UI to see the remote context selection dropdown:
 
-Download a nightly (not release) build for your host OS from the [Builds page](https://renderdoc.org/builds). Android bits will be in <code class="docutils literal"><span class="pre">android</span></code> directory.
+![Remote Context Selection](https://user-images.githubusercontent.com/661798/33998224-d5e20350-e0de-11e7-96f8-e7558f8db8fb.png)
 
-Or, you can build from source for each platform by following the (soon to be posted) steps on [github](https://github.com/baldurk/renderdoc/blob/master/CONTRIBUTING.md).
+By default when you start up, this is set to "Local" which means all capture and replay happens on the host computer. To switch to a connected android device, click the drop-down and select your device from the options:
 
-## Set up your APK for debugging
+![Available Android Hosts](https://user-images.githubusercontent.com/661798/33998328-16f2de64-e0df-11e7-8896-9604db206454.png)
 
-In order to capture APIs from a package, the APK needs to be compiled with the following manifest permissions:
+> _NOTE_: If you don't see your android device listed, try restarting the program as available devices are scanned on startup.
 
-```
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
-<uses-permission android:name="android.permission.INTERNET"/>
-```
+Each device listed will likely have a :x: next to it, indicating that RenderDoc's capture & replay app is not yet running on the device. Select a device, and RenderDoc will check that RenderDoc's app is installed and run it.
 
-It also must contain the RenderDoc Vulkan layer. You must provide the layer for the ABI you are going to target, or the layer will not be loaded, i.e.:
+![Running Remote Server](https://user-images.githubusercontent.com/661798/33998418-534280a4-e0df-11e7-94b5-6a2a6f7991da.png)
 
-```
- $ jar tf game.apk | grep libVkLayer_GLES_RenderDoc
- lib/armeabi-v7a/libVkLayer_GLES_RenderDoc.so
- lib/arm64-v8a/libVkLayer_GLES_RenderDoc.so
- lib/x86/libVkLayer_GLES_RenderDoc.so
- lib/x86_64/libVkLayer_GLES_RenderDoc.so
- lib/mips/libVkLayer_GLES_RenderDoc.so
- lib/mips64/libVkLayer_GLES_RenderDoc.so
-```
+Once RenderDoc's app is running, you are ready to capture and replay on android, and the drop-down will indicate the new active connection.
 
-You can add the layer to your APK in many ways. One easy way is using <code class="docutils literal"><span class="pre">aapt</span></code>, which can be downloaded using Android Studio.
+![Connected to Android device](https://user-images.githubusercontent.com/661798/33998498-911ab0e0-e0df-11e7-9c84-caeef82e4e66.png)
 
-```
-aapt add game.apk lib/armeabi-v7a/libVkLayer_GLES_RenderDoc.so
-aapt add game.apk lib/arm64-v8a/libVkLayer_GLES_RenderDoc.so
-```
+You can now use the RenderDoc UI as normal, and the entire workflow is exactly the same as you are used to on desktop, except that the capture and replay will happen on the selected android device. For example, when you click browse for an executable to run, it will list the installed packages.
 
-You may also need to re-sign your APK in order to install it.  The following steps provide an example of signing with a debug key:
+![Selecting Android package to run](https://user-images.githubusercontent.com/661798/33998780-7e751c04-e0e0-11e7-8a94-1c90cd77ccb8.png)
 
-```
-mv game.apk game-unaligned.apk
-zip -d game-unaligned.apk META-INF/*
-jarsigner -verbose -keystore ~/.android/debug.keystore -storepass android -keypass android game-unaligned.apk androiddebugkey
-zipalign 4 game-unaligned.apk game.apk
-```
+If you see a message about the package not being set up for RenderDoc capture, [see below in Package Requirements](#package-requirements)
 
-## Set up your Android device
+Then once connected, you can trigger captures and open them as normal.
 
-RenderDoc uses an APK on the target in order to capture and replay Vulkan events. To install it, determine your target architecture and then install both APKs:
+![Capturing a frame](https://user-images.githubusercontent.com/661798/33998814-9db7abae-e0e0-11e7-9f3b-c3c3bed283fe.png)
 
-```
-adb install -r --abi <target abi> RenderDocCmd.apk
-adb install -r --abi <target abi> game.apk
-```
+# Package requirements
 
-## Steps to use RenderDoc UI for Android
+RenderDoc cannot capture from any package installed on the device, the package must be configured first. When you select a package, RenderDoc will show a message indicating that it is scanning for the configuration:
 
-1. In <code class="docutils literal"><span class="pre">Tools &gt; Options &gt; Android</span></code>, set the path to your <code class="docutils literal"><span class="pre">adb</span></code> executable.
-2. Connect your Android device and look for <code class="docutils literal"><span class="pre">"Allow USB debugging?"</span></code> on its screen. Click <code class="docutils literal"><span class="pre">OK</span></code>
-   * You may need to enable Developer Mode for this prompt to appear.
-   * Check that your device is listed using <code class="docutils literal"><span class="pre">adb devices</span></code>
-3. Start the RenderDoc server by clicking on <code class="docutils literal"><span class="pre">Tools -> Manage Remote Servers</span></code>. Find the device you want to target, and click <code class="docutils literal"><span class="pre">Run Server</span></code>.  Once it has started, close the menu.
-4. Check your device's screen and <code class="docutils literal"><span class="pre">Allow</span></code> RenderDocCmd to access files on your device.
-   * This is required to store capture files on <code class="docutils literal"><span class="pre">/sdcard/</span></code>
-5. Change your current Replay Context to your device using the bottom left menu, which should now show your device as Online.
-6. In the capture executable tab, there is a button on the right of <code class="docutils literal"><span class="pre">Executable Path</span></code> that lets you select an installed Android package for capture.
-7. Select your package and press the <code class="docutils literal"><span class="pre">Launch</span></code> button in the bottom right of the tab to start the package on the device.
-8. If everything went successfully, a new tab will open with a button to Trigger captures.
-9. If any of these operations failed, (e.g. you dont have the RenderDocCmd.apk installed), you can see adb command output in <code class="docutils literal"><span class="pre">Help &gt; View Diagnostic Log File</span></code>
+![Scanning for RenderDoc configuration](https://user-images.githubusercontent.com/661798/33998955-06f94b18-e0e1-11e7-96c9-da1dc2154815.png)
 
-## Troubleshooting
+If everything is OK, the message will disappear and you're good to go.
 
-* If you see <code class="docutils literal"><span class="pre">Didn't get proper handshake</span></code> in your log, that may the RenderDoc layer wasn't loaded properly, which is critical for this workflow. Double check the following:
-  * Ensure your APK was packaged with the required permissions.
-    * They will be granted automatically by the RenderDoc UI.
-  * Ensure you have inserted the layer into the correct location in the APK, i.e. correct ABI.
-  * Ensure you installed the correct ABI of both APKs, RenderDocCmd and target.
-  * Check the device's screen and ensure RenderDocCmd.apk has been granted permissions.
+If the package is not configured, you'll see this warning:
 
-* If you see <code class="docutils literal"><span class="pre">No API detected</span></code> error in the UI:
-  * Be sure to launch the application via the RenderDoc "Capture Executable" tab, rather than try to attach to an application that is already running.
+![Configuration problem detected](https://user-images.githubusercontent.com/661798/33999027-3578718a-e0e1-11e7-9b42-bb8bd1099f9a.png)
 
-### Avoiding timeouts on certain games
-* Navigate to <code class="docutils literal"><span class="pre">Tools -> Options -> Android</span></code> and set <code class="docutils literal"><span class="pre">Max Connection Timeout</span></code> to 60. The reason for that is because on some games, e.g. HIT, the Vulkan instance takes a long time to initialize (i.e. more than 30 seconds) 
-# OpenGL ES
+Clicking on the message will give more details. How to fix this depends on whether you're using Vulkan or OpenGL ES.
 
-Support for debugging OpenGL ES on Android is in early stages, but you can give them a try:
+## Vulkan
 
-* Build librenderdoc.so for your target ABI (i.e. armeabi-v7a)
-* Remove linking to libEGL.so/libGL.so from your application, and link to librenderdoc.so which will shim GL calls
-* Install RenderDocCmd.apk on the device and start remote server.
+For Vulkan, in most cases RenderDoc can patch the package to enable capture without any further effort. If you click on the warning message above, you will be prompted if you want to patch the package.
 
-We will update these steps as OpenGL ES debugging improves. 
+> _NOTE_: Patching the package involves pulling it from the device, adding the RenderDoc layer library, and re-signing it. The signing happens with a debug key, and so might cause problems with applications that check their integrity or download data based on the key.
+
+If all goes well, the patched package will now be ready to capture. You can try launching and following along the quick start above.
+
+If there's a problem with the patching process, or your package will not work if it's re-signed, you must insert the RenderDoc vulkan layer during your package build process. In the RenderDoc distribution (e.g. `C:\Program Files\RenderDoc` or `/usr/share/renderdoc`) you'll find an `android` subdirectory that contains Android support files. Within you'll find `lib/<abi>/libVkLayer_GLES_RenderDoc.so` which you must add into your package at build time.
+
+## OpenGL ES
+
+OpenGL ES unfortunately requires a link-time change to your package, and so it is impossible for the patching process to work. Note that since it can't be determined whether your package uses OpenGL ES or Vulkan the UI will still prompt to patch, but it will not work.
+
+Instead you have to change your linking process to *remove* any references to linking to `libEGL.so` or `libGL.so` (i.e. remove `-lEGL` or `-lGL`) and instead link to `libVkLayer_GLES_RenderDoc.so`, which can be found in the RenderDoc distribution (e.g. `C:\Program Files\RenderDoc` or `/usr/share/renderdoc`) under an `android` subdirectory.
+
+RenderDoc will provide all the same symbols as `libEGL` but now will support capturing when you run the package.
+
+Since this happens at link time, to disable RenderDoc you must re-link without referencing its library.
+
+# Avoiding timeouts on certain packages
+
+If your package can take a long time to startup, you can go to `Tools > Settings > Android` and increase the `Max Connection Timeout`.
+
+# Troubleshooting
+
+RenderDoc assumes your device is configured for debugging. Check that it appears in `adb devices`. [See here](https://developer.android.com/studio/run/device.html) for instructions on how to configure that.
+
+RenderDoc does its best to locate or provide necessary android tools. On windows, these tools are shipped with the distributions and all that's required is `java` - either in your `PATH` or via the `JAVA_HOME` environment variable. If these tools aren't present then RenderDoc searches through `PATH` and other variables like `ANDROID_HOME` or `ANDROID_SDK_ROOT` to find the SDK. If you don't have those variables set, you can browse to the SDK and JDK folders via `Tools > Settings > Android`.
+
+If something goes wrong with these steps, please file an issue! The process should be as smooth as possible given Android's platform limitations, so if you encounter problems it's a bug.
+
+Often when an operation fails, more information is available via `Help > View Diagnostic Log`.
