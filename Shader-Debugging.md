@@ -1,3 +1,5 @@
+# This page is quite out of date - it is left here only for archival reasons until it can be updated
+
 ## UI interface
 
 The shader debugging is requested from the UI layer by use of these functions:
