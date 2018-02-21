@@ -1,3 +1,5 @@
+# This page is quite out of date - it is left here only for archival reasons until it can be updated
+
 Adding a new UI window is fairly straight forward, and you can look at some of the simpler ones like `APIInspector` to see how it's done.
 
 Basically you want to take a `Core` parameter in your constructor and hold onto it, as this is how you'll access the main interface when you want to do anything. When you get a callback from `OnEventSelected` you can do `Core.Renderer.BeginInvoke` to get a callback on the render thread with a handle to the `ReplayRenderer` to do things. **Do not** cache this handle, and only access it inside these callbacks. **NOTE:** When on the render thread you cannot access your UI directly, you must invoke back onto the UI thread or otherwise post a message to be picked up by the UI.
