@@ -83,3 +83,4 @@ I've had to work around a few weird or inconsistent behaviours, or bugs (confirm
 * **Planetary Annihilation** - captures & replays successfully. Tested on windows.
 * **UE4** - captures & replays successfully. Elemental demo tested, windows and linux tested. (Linux captures replay on linux & windows). - **Currently UE4 uses coherent persistent maps, which are very slow by their nature. I recommend you disable OpenGL.UBODirectWrite and OpenGL.UseStagingBuffer to bypass persistent map usage.**
 * **Clockwork Empires** - captures & replays successfully, windows tested.
+* **Build A World EDU** and **IrrlichtBAW** - captures & replays successfully, windows and linux tested. **Likes to use coherent persistent maps, especially on Intel HD Graphics, so capture is extremely slow.**
