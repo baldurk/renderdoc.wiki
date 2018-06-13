@@ -9,8 +9,7 @@ RenderDoc supports Vulkan 1.0 and any core extensions (such as the WSI extension
 # Current status
 
 * RenderDoc assumes that API use is valid and defined, according to the definition of the spec. Similar to how drivers have only minimal built-in error checking, so does RenderDoc.
-* At the moment RenderDoc only supports a single VkDevice and VkQueue per VkInstance, and likewise multiple VkInstances in a single program is untested.
-* Given the above, RenderDoc also doesn't support sharing and transfering ownership of resources between different queues
+* At the moment RenderDoc only supports a single VkDevice per VkInstance, and likewise multiple VkInstances in a single program is untested.
 * RenderDoc captures are not currently portable between machines unless their hardware/driver configuration is almost identical.
 * When using sparse textures, only 2D images without array slices or mips are supported
 
