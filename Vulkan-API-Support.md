@@ -17,4 +17,3 @@ RenderDoc supports Vulkan 1.1 and any core extensions (such as the WSI extension
 
 * Shader debugging
 * Pixel history
-* Geometry/tessellation shader output display in the mesh output pane
