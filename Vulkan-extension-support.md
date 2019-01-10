@@ -113,9 +113,13 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## KHR Extensions
 
 * `VK_KHR_swapchain_mutable_format`
+* `VK_KHR_shader_float16_int8`
+* `VK_KHR_shader_float_controls`
+* `VK_KHR_depth_stencil_resolve`
 
 ## EXT Extensions
 
+* `VK_EXT_buffer_device_address`
 * `VK_EXT_scalar_block_layout`
 * `VK_EXT_separate_stencil_usage`
 * `VK_EXT_blend_operation_advanced`
@@ -129,6 +133,9 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_calibrated_timestamps`
 * `VK_EXT_fragment_density_map`
+* `VK_EXT_memory_budget`
+* `VK_EXT_memory_priority`
+* `VK_EXT_validation_features`
 
 ## Platform/IHV Extensions
 
@@ -266,6 +273,7 @@ grep '<extension ' vk.xml |
 080    VK_KHR_external_semaphore_fd
 081    VK_KHR_push_descriptor
 082    VK_EXT_conditional_rendering
+083    VK_KHR_shader_float16_int8
 084    VK_KHR_16bit_storage
 085    VK_KHR_incremental_present
 086    VK_KHR_descriptor_update_template
@@ -340,7 +348,9 @@ grep '<extension ' vk.xml |
 190    VK_AMD_memory_overallocation_behavior
 191    VK_EXT_vertex_attribute_divisor
 197    VK_KHR_driver_properties
+198    VK_KHR_shader_float_controls
 199    VK_NV_shader_subgroup_partitioned
+200    VK_KHR_depth_stencil_resolve
 201    VK_KHR_swapchain_mutable_format
 202    VK_NV_compute_shader_derivatives
 203    VK_NV_mesh_shader
@@ -356,5 +366,9 @@ grep '<extension ' vk.xml |
 222    VK_EXT_scalar_block_layout
 224    VK_GOOGLE_hlsl_functionality1
 225    VK_GOOGLE_decorate_string
+238    VK_EXT_memory_budget
+239    VK_EXT_memory_priority
+245    VK_EXT_buffer_device_address
 247    VK_EXT_separate_stencil_usage
+248    VK_EXT_validation_features
 ```
