@@ -44,6 +44,7 @@
 * `VK_KHR_bind_memory2`
 * `VK_KHR_create_renderpass2`
 * `VK_KHR_dedicated_allocation`
+* `VK_KHR_depth_stencil_resolve`
 * `VK_KHR_descriptor_update_template`
 * `VK_KHR_device_group_creation`
 * `VK_KHR_device_group`
@@ -78,11 +79,14 @@
 * `VK_KHR_sampler_mirror_clamp_to_edge`
 * `VK_KHR_sampler_ycbcr_conversion`
 * `VK_KHR_shader_atomic_int64`
+* `VK_KHR_shader_float16_int8`
+* `VK_KHR_shader_float_controls`
 * `VK_KHR_shader_draw_parameters`
 * `VK_KHR_shared_presentable_image`
 * `VK_KHR_storage_buffer_storage_class`
 * `VK_KHR_surface`
 * `VK_KHR_swapchain`
+* `VK_KHR_swapchain_mutable_format`
 * `VK_KHR_variable_pointers`
 * `VK_KHR_vulkan_memory_model`
 * `VK_KHR_win32_keyed_mutex`
@@ -111,11 +115,6 @@
 KHR extensions will definitely be implemented. EXT extensions are likely to be implemented in future but current plans or priorities may vary. Vendor extensions likely won't but could be given demand/ease of implementation.
 
 ## KHR Extensions
-
-* `VK_KHR_swapchain_mutable_format`
-* `VK_KHR_shader_float16_int8`
-* `VK_KHR_shader_float_controls`
-* `VK_KHR_depth_stencil_resolve`
 
 ## EXT Extensions
 
