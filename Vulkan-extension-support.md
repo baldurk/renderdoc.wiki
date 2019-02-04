@@ -135,6 +135,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_memory_budget`
 * `VK_EXT_memory_priority`
 * `VK_EXT_validation_features`
+* `VK_EXT_filter_cubic`
 
 ## Platform/IHV Extensions
 
@@ -174,6 +175,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_NV_scissor_exclusive`
 * `VK_NV_shading_rate_image`
 * `VK_NV_viewport_swizzle`
+* `VK_NV_dedicated_allocation_image_aliasing`
 
 ## WSI for other platforms
 
@@ -337,6 +339,7 @@ grep '<extension ' vk.xml |
 167    VK_NV_representative_fragment_test
 169    VK_KHR_maintenance3
 170    VK_KHR_draw_indirect_count
+171    VK_EXT_filter_cubic
 175    VK_EXT_global_priority
 178    VK_KHR_8bit_storage
 179    VK_EXT_external_memory_host
@@ -367,6 +370,7 @@ grep '<extension ' vk.xml |
 225    VK_GOOGLE_decorate_string
 238    VK_EXT_memory_budget
 239    VK_EXT_memory_priority
+241    VK_NV_dedicated_allocation_image_aliasing
 245    VK_EXT_buffer_device_address
 247    VK_EXT_separate_stencil_usage
 248    VK_EXT_validation_features
