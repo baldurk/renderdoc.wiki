@@ -15,6 +15,7 @@
 * `VK_AMD_texture_gather_bias_lod`
 * `VK_EXT_acquire_xlib_display`
 * `VK_EXT_astc_decode_mode`
+* `VK_EXT_conditional_rendering`
 * `VK_EXT_conservative_rasterization`
 * `VK_EXT_debug_marker`
 * `VK_EXT_debug_report`
@@ -124,7 +125,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_scalar_block_layout`
 * `VK_EXT_separate_stencil_usage`
 * `VK_EXT_blend_operation_advanced`
-* `VK_EXT_conditional_rendering`
 * `VK_EXT_descriptor_indexing`
 * `VK_EXT_discard_rectangles`
 * `VK_EXT_external_memory_host`
