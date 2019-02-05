@@ -15,6 +15,7 @@
 * `VK_AMD_texture_gather_bias_lod`
 * `VK_EXT_acquire_xlib_display`
 * `VK_EXT_astc_decode_mode`
+* `VK_EXT_calibrated_timestamps`
 * `VK_EXT_conditional_rendering`
 * `VK_EXT_conservative_rasterization`
 * `VK_EXT_debug_marker`
@@ -22,6 +23,7 @@
 * `VK_EXT_debug_utils`
 * `VK_EXT_depth_range_unrestricted`
 * `VK_EXT_direct_mode_display`
+* `VK_EXT_discard_rectangles`
 * `VK_EXT_display_control`
 * `VK_EXT_display_surface_counter`
 * `VK_EXT_external_memory_dma_buf`
@@ -31,7 +33,9 @@
 * `VK_EXT_pci_bus_info`
 * `VK_EXT_post_depth_coverage`
 * `VK_EXT_queue_family_foreign`
+* `VK_EXT_sample_locations`
 * `VK_EXT_sampler_filter_minmax`
+* `VK_EXT_separate_stencil_usage`
 * `VK_EXT_shader_stencil_export`
 * `VK_EXT_shader_subgroup_ballot`
 * `VK_EXT_shader_subgroup_vote`
@@ -39,6 +43,7 @@
 * `VK_EXT_swapchain_colorspace`
 * `VK_EXT_transform_feedback`
 * `VK_EXT_validation_cache`
+* `VK_EXT_validation_features`
 * `VK_EXT_validation_flags`
 * `VK_EXT_vertex_attribute_divisor`
 * `VK_KHR_16bit_storage`
@@ -121,20 +126,15 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## EXT Extensions
 
-* `VK_EXT_buffer_device_address`
 * `VK_EXT_scalar_block_layout`
-* `VK_EXT_separate_stencil_usage`
-* `VK_EXT_blend_operation_advanced`
+* `VK_EXT_buffer_device_address`
 * `VK_EXT_descriptor_indexing`
-* `VK_EXT_discard_rectangles`
-* `VK_EXT_external_memory_host`
-* `VK_EXT_hdr_metadata`
 * `VK_EXT_inline_uniform_block`
-* `VK_EXT_sample_locations`
+* `VK_EXT_blend_operation_advanced`
+* `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
-* `VK_EXT_calibrated_timestamps`
+* `VK_EXT_hdr_metadata`
 * `VK_EXT_fragment_density_map`
-* `VK_EXT_validation_features`
 * `VK_EXT_filter_cubic`
 
 ## Platform/IHV Extensions
