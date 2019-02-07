@@ -35,6 +35,7 @@
 * `VK_EXT_queue_family_foreign`
 * `VK_EXT_sample_locations`
 * `VK_EXT_sampler_filter_minmax`
+* `VK_EXT_scalar_block_layout`
 * `VK_EXT_separate_stencil_usage`
 * `VK_EXT_shader_stencil_export`
 * `VK_EXT_shader_subgroup_ballot`
@@ -126,7 +127,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## EXT Extensions
 
-* `VK_EXT_scalar_block_layout`
 * `VK_EXT_buffer_device_address`
 * `VK_EXT_descriptor_indexing`
 * `VK_EXT_inline_uniform_block`
