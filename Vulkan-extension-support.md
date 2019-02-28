@@ -128,13 +128,14 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## EXT Extensions
 
-* `VK_EXT_buffer_device_address`
-* `VK_EXT_descriptor_indexing`
-* `VK_EXT_inline_uniform_block`
 * `VK_EXT_blend_operation_advanced`
+* `VK_EXT_buffer_device_address`
+* `VK_EXT_depth_clip_enable`
+* `VK_EXT_descriptor_indexing`
 * `VK_EXT_external_memory_host`
-* `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_hdr_metadata`
+* `VK_EXT_image_drm_format_modifier`
+* `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
 
 ## Platform/IHV Extensions
@@ -165,7 +166,9 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ### NV
 
 * `VK_NV_clip_space_w_scaling`
+* `VK_NV_cooperative_matrix`
 * `VK_NV_corner_sampled_image`
+* `VK_NV_dedicated_allocation_image_aliasing`
 * `VK_NV_device_diagnostic_checkpoints`
 * `VK_NV_fill_rectangle`
 * `VK_NV_fragment_coverage_to_color`
@@ -175,7 +178,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_NV_scissor_exclusive`
 * `VK_NV_shading_rate_image`
 * `VK_NV_viewport_swizzle`
-* `VK_NV_dedicated_allocation_image_aliasing`
 
 ## WSI for other platforms
 
@@ -292,6 +294,7 @@ grep '<extension ' vk.xml |
 099    VK_NV_viewport_swizzle
 100    VK_EXT_discard_rectangles
 102    VK_EXT_conservative_rasterization
+103    VK_EXT_depth_clip_enable
 105    VK_EXT_swapchain_colorspace
 106    VK_EXT_hdr_metadata
 110    VK_KHR_create_renderpass2
@@ -374,4 +377,5 @@ grep '<extension ' vk.xml |
 245    VK_EXT_buffer_device_address
 247    VK_EXT_separate_stencil_usage
 248    VK_EXT_validation_features
+250    VK_NV_cooperative_matrix
 ```
