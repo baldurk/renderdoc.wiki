@@ -137,6 +137,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
+* `VK_EXT_ycbcr_image_arrays`
 
 ## Platform/IHV Extensions
 
@@ -181,7 +182,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## WSI for other platforms
 
-* `VK_EXT_macos_ios_window`
+* `VK_EXT_metal_surface`
 * `VK_KHR_wayland_surface`
 * `VK_FUCHSIA_imagepipe_surface`
 * `VK_MVK_ios_surface`
@@ -202,6 +203,7 @@ These will never be implemented in their current form.
 * `VK_NV_glsl_shader`
 * `VK_NVX_device_generated_commands`
 * `VK_NVX_multiview_per_view_attributes`
+* `VK_NVX_image_view_handle`
 
 # All extensions
 
@@ -241,6 +243,7 @@ grep '<extension ' vk.xml |
 026    VK_AMD_gcn_shader
 027    VK_NV_dedicated_allocation
 029    VK_EXT_transform_feedback
+031    VK_NVX_image_view_handle
 034    VK_AMD_draw_indirect_count
 036    VK_AMD_negative_viewport_height
 037    VK_AMD_gpu_shader_half_float
@@ -366,7 +369,7 @@ grep '<extension ' vk.xml |
 212    VK_KHR_vulkan_memory_model
 213    VK_EXT_pci_bus_info
 215    VK_FUCHSIA_imagepipe_surface
-218    VK_EXT_macos_ios_window
+218    VK_EXT_metal_surface
 219    VK_EXT_fragment_density_map
 222    VK_EXT_scalar_block_layout
 224    VK_GOOGLE_hlsl_functionality1
@@ -378,4 +381,5 @@ grep '<extension ' vk.xml |
 247    VK_EXT_separate_stencil_usage
 248    VK_EXT_validation_features
 250    VK_NV_cooperative_matrix
+253    VK_EXT_ycbcr_image_arrays
 ```
