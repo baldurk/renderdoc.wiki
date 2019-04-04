@@ -103,6 +103,8 @@
 * `VK_KHR_win32_surface`
 * `VK_KHR_xcb_surface`
 * `VK_KHR_xlib_surface`
+* `VK_GGP_frame_token`
+* `VK_GGP_stream_descriptor_surface`
 * `VK_GOOGLE_decorate_string`
 * `VK_GOOGLE_hlsl_functionality1`
 * `VK_IMG_format_pvrtc`
@@ -126,6 +128,8 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
+* `VK_KHR_surface_protected_capabilities`
+
 ## EXT Extensions
 
 * `VK_EXT_blend_operation_advanced`
@@ -133,16 +137,20 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_depth_clip_enable`
 * `VK_EXT_descriptor_indexing`
 * `VK_EXT_external_memory_host`
+* `VK_EXT_full_screen_exclusive`
 * `VK_EXT_hdr_metadata`
+* `VK_EXT_host_query_reset`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
+* `VK_EXT_pipeline_creation_feedback`
 * `VK_EXT_ycbcr_image_arrays`
 
 ## Platform/IHV Extensions
 
 ### AMD
 
+* `VK_AMD_display_native_hdr`
 * `VK_AMD_memory_overallocation_behavior`
 * `VK_AMD_rasterization_order`
 * `VK_AMD_shader_info`
@@ -251,6 +259,7 @@ grep '<extension ' vk.xml |
 042    VK_AMD_texture_gather_bias_lod
 043    VK_AMD_shader_info
 047    VK_AMD_shader_image_load_store_lod
+050    VK_GGP_stream_descriptor_surface
 051    VK_NV_corner_sampled_image
 054    VK_KHR_multiview
 055    VK_IMG_format_pvrtc
@@ -355,6 +364,8 @@ grep '<extension ' vk.xml |
 186    VK_AMD_shader_core_properties
 190    VK_AMD_memory_overallocation_behavior
 191    VK_EXT_vertex_attribute_divisor
+192    VK_GGP_frame_token
+193    VK_EXT_pipeline_creation_feedback
 197    VK_KHR_driver_properties
 198    VK_KHR_shader_float_controls
 199    VK_NV_shader_subgroup_partitioned
@@ -368,6 +379,7 @@ grep '<extension ' vk.xml |
 207    VK_NV_device_diagnostic_checkpoints
 212    VK_KHR_vulkan_memory_model
 213    VK_EXT_pci_bus_info
+214    VK_AMD_display_native_hdr
 215    VK_FUCHSIA_imagepipe_surface
 218    VK_EXT_metal_surface
 219    VK_EXT_fragment_density_map
@@ -376,10 +388,13 @@ grep '<extension ' vk.xml |
 225    VK_GOOGLE_decorate_string
 238    VK_EXT_memory_budget
 239    VK_EXT_memory_priority
+240    VK_KHR_surface_protected_capabilities
 241    VK_NV_dedicated_allocation_image_aliasing
 245    VK_EXT_buffer_device_address
 247    VK_EXT_separate_stencil_usage
 248    VK_EXT_validation_features
 250    VK_NV_cooperative_matrix
 253    VK_EXT_ycbcr_image_arrays
+256    VK_EXT_full_screen_exclusive
+262    VK_EXT_host_query_reset
 ```
