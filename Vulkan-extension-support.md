@@ -21,6 +21,7 @@
 * `VK_EXT_debug_marker`
 * `VK_EXT_debug_report`
 * `VK_EXT_debug_utils`
+* `VK_EXT_depth_clip_enable`
 * `VK_EXT_depth_range_unrestricted`
 * `VK_EXT_direct_mode_display`
 * `VK_EXT_discard_rectangles`
@@ -29,9 +30,11 @@
 * `VK_EXT_external_memory_dma_buf`
 * `VK_EXT_fragment_density_map`
 * `VK_EXT_global_priority`
+* `VK_EXT_host_query_reset`
 * `VK_EXT_memory_budget`
 * `VK_EXT_memory_priority`
 * `VK_EXT_pci_bus_info`
+* `VK_EXT_pipeline_creation_feedback`
 * `VK_EXT_post_depth_coverage`
 * `VK_EXT_queue_family_foreign`
 * `VK_EXT_sample_locations`
@@ -48,6 +51,7 @@
 * `VK_EXT_validation_features`
 * `VK_EXT_validation_flags`
 * `VK_EXT_vertex_attribute_divisor`
+* `VK_EXT_ycbcr_image_arrays`
 * `VK_KHR_16bit_storage`
 * `VK_KHR_8bit_storage`
 * `VK_KHR_android_surface`
@@ -134,17 +138,13 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 * `VK_EXT_blend_operation_advanced`
 * `VK_EXT_buffer_device_address`
-* `VK_EXT_depth_clip_enable`
 * `VK_EXT_descriptor_indexing`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_full_screen_exclusive`
 * `VK_EXT_hdr_metadata`
-* `VK_EXT_host_query_reset`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
-* `VK_EXT_pipeline_creation_feedback`
-* `VK_EXT_ycbcr_image_arrays`
 
 ## Platform/IHV Extensions
 
