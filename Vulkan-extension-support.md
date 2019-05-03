@@ -142,6 +142,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_external_memory_host`
 * `VK_EXT_full_screen_exclusive`
 * `VK_EXT_hdr_metadata`
+* `VK_EXT_headless_surface`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
@@ -396,5 +397,6 @@ grep '<extension ' vk.xml |
 250    VK_NV_cooperative_matrix
 253    VK_EXT_ycbcr_image_arrays
 256    VK_EXT_full_screen_exclusive
+257    VK_EXT_headless_surface
 262    VK_EXT_host_query_reset
 ```
