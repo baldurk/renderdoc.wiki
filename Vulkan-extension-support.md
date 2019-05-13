@@ -1,6 +1,7 @@
 # Supported extensions
 
 * `VK_AMD_buffer_marker`
+* `VK_AMD_display_native_hdr`
 * `VK_AMD_gcn_shader`
 * `VK_AMD_gpu_shader_half_float`
 * `VK_AMD_gpu_shader_int16`
@@ -29,7 +30,9 @@
 * `VK_EXT_display_surface_counter`
 * `VK_EXT_external_memory_dma_buf`
 * `VK_EXT_fragment_density_map`
+* `VK_EXT_full_screen_exclusive`
 * `VK_EXT_global_priority`
+* `VK_EXT_hdr_metadata`
 * `VK_EXT_host_query_reset`
 * `VK_EXT_memory_budget`
 * `VK_EXT_memory_priority`
@@ -133,6 +136,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## KHR Extensions
 
 * `VK_KHR_surface_protected_capabilities`
+* `VK_KHR_uniform_buffer_standard_layout`
 
 ## EXT Extensions
 
@@ -140,8 +144,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_buffer_device_address`
 * `VK_EXT_descriptor_indexing`
 * `VK_EXT_external_memory_host`
-* `VK_EXT_full_screen_exclusive`
-* `VK_EXT_hdr_metadata`
 * `VK_EXT_headless_surface`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
@@ -151,7 +153,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ### AMD
 
-* `VK_AMD_display_native_hdr`
 * `VK_AMD_memory_overallocation_behavior`
 * `VK_AMD_rasterization_order`
 * `VK_AMD_shader_info`
@@ -178,6 +179,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_NV_clip_space_w_scaling`
 * `VK_NV_cooperative_matrix`
 * `VK_NV_corner_sampled_image`
+* `VK_NV_coverage_reduction_mode`
 * `VK_NV_dedicated_allocation_image_aliasing`
 * `VK_NV_device_diagnostic_checkpoints`
 * `VK_NV_fill_rectangle`
@@ -395,7 +397,9 @@ grep '<extension ' vk.xml |
 247    VK_EXT_separate_stencil_usage
 248    VK_EXT_validation_features
 250    VK_NV_cooperative_matrix
+251    VK_NV_coverage_reduction_mode
 253    VK_EXT_ycbcr_image_arrays
+254    VK_KHR_uniform_buffer_standard_layout
 256    VK_EXT_full_screen_exclusive
 257    VK_EXT_headless_surface
 262    VK_EXT_host_query_reset
