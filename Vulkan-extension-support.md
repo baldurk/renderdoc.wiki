@@ -166,6 +166,11 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 * `VK_IMG_filter_cubic`
 
+### Intel
+
+* `VK_INTEL_shader_integer_functions2`
+* `VK_INTEL_performance_query`
+
 ### GOOGLE
 
 * `VK_GOOGLE_display_timing`
@@ -380,6 +385,8 @@ grep '<extension ' vk.xml |
 205    VK_NV_shader_image_footprint
 206    VK_NV_scissor_exclusive
 207    VK_NV_device_diagnostic_checkpoints
+210    VK_INTEL_shader_integer_functions2
+211    VK_INTEL_performance_query
 212    VK_KHR_vulkan_memory_model
 213    VK_EXT_pci_bus_info
 214    VK_AMD_display_native_hdr
