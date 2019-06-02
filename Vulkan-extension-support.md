@@ -144,6 +144,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_blend_operation_advanced`
 * `VK_EXT_buffer_device_address`
 * `VK_EXT_external_memory_host`
+* `VK_EXT_fragment_shader_interlock`
 * `VK_EXT_headless_surface`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
@@ -193,6 +194,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_NV_mesh_shader`
 * `VK_NV_representative_fragment_test`
 * `VK_NV_scissor_exclusive`
+* `VK_NV_shader_sm_builtins`
 * `VK_NV_shading_rate_image`
 * `VK_NV_viewport_swizzle`
 
@@ -350,6 +352,7 @@ grep '<extension ' vk.xml |
 150    VK_NV_fragment_coverage_to_color
 153    VK_NV_framebuffer_mixed_samples
 154    VK_NV_fill_rectangle
+155    VK_NV_shader_sm_builtins
 156    VK_EXT_post_depth_coverage
 157    VK_KHR_sampler_ycbcr_conversion
 158    VK_KHR_bind_memory2
@@ -405,6 +408,7 @@ grep '<extension ' vk.xml |
 248    VK_EXT_validation_features
 250    VK_NV_cooperative_matrix
 251    VK_NV_coverage_reduction_mode
+252    VK_EXT_fragment_shader_interlock
 253    VK_EXT_ycbcr_image_arrays
 254    VK_KHR_uniform_buffer_standard_layout
 256    VK_EXT_full_screen_exclusive
