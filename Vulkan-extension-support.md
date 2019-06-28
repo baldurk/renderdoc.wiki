@@ -31,9 +31,11 @@
 * `VK_EXT_display_surface_counter`
 * `VK_EXT_external_memory_dma_buf`
 * `VK_EXT_fragment_density_map`
+* `VK_EXT_fragment_shader_interlock`
 * `VK_EXT_full_screen_exclusive`
 * `VK_EXT_global_priority`
 * `VK_EXT_hdr_metadata`
+* `VK_EXT_headless_surface`
 * `VK_EXT_host_query_reset`
 * `VK_EXT_memory_budget`
 * `VK_EXT_memory_priority`
@@ -103,8 +105,10 @@
 * `VK_KHR_shared_presentable_image`
 * `VK_KHR_storage_buffer_storage_class`
 * `VK_KHR_surface`
+* `VK_KHR_surface_protected_capabilities`
 * `VK_KHR_swapchain`
 * `VK_KHR_swapchain_mutable_format`
+* `VK_KHR_uniform_buffer_standard_layout`
 * `VK_KHR_variable_pointers`
 * `VK_KHR_vulkan_memory_model`
 * `VK_KHR_win32_keyed_mutex`
@@ -136,16 +140,13 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* `VK_KHR_surface_protected_capabilities`
-* `VK_KHR_uniform_buffer_standard_layout`
+* All KHR extensions are supported.
 
 ## EXT Extensions
 
 * `VK_EXT_blend_operation_advanced`
 * `VK_EXT_buffer_device_address`
 * `VK_EXT_external_memory_host`
-* `VK_EXT_fragment_shader_interlock`
-* `VK_EXT_headless_surface`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
