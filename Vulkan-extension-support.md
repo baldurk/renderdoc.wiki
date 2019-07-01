@@ -47,11 +47,13 @@
 * `VK_EXT_sampler_filter_minmax`
 * `VK_EXT_scalar_block_layout`
 * `VK_EXT_separate_stencil_usage`
+* `VK_EXT_shader_demote_to_helper_invocation`
 * `VK_EXT_shader_stencil_export`
 * `VK_EXT_shader_subgroup_ballot`
 * `VK_EXT_shader_subgroup_vote`
 * `VK_EXT_shader_viewport_index_layer`
 * `VK_EXT_swapchain_colorspace`
+* `VK_EXT_texel_buffer_alignment`
 * `VK_EXT_transform_feedback`
 * `VK_EXT_validation_cache`
 * `VK_EXT_validation_features`
@@ -415,4 +417,6 @@ grep '<extension ' vk.xml |
 256    VK_EXT_full_screen_exclusive
 257    VK_EXT_headless_surface
 262    VK_EXT_host_query_reset
+277    VK_EXT_shader_demote_to_helper_invocation
+282    VK_EXT_texel_buffer_alignment
 ```
