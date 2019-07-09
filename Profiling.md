@@ -1,6 +1,10 @@
-Profiling support in RenderDoc is currently almost non-existant. This should change :).
+Profiling support in RenderDoc is currently minimal. This should change :).
 
-At the moment the profiling is limited to clicking 'time' in the event browser to get per-drawcall timings. While this is fairly decent and should stay (at least having that time), we really need dedicated windows and UI for profiling.
+At the moment the profiling is limited to clicking 'time' in the event browser to get per-drawcall timings. RenderDoc also allows viewing performance counters across capture events, at the moment with support for AMD's GPA library and NVIDIA's NvPerfKit. See [Performance Counter Viewer](https://github.com/baldurk/renderdoc/blob/v1.x/docs/window/performance_counter_viewer.rst) in the docs for more details. While this is fairly decent and should stay, we really need dedicated windows and UI for profiling.
+
+The remaining following text was written in April 2014, but remains relevant:
+
+-------------------------------------
 
 The main portal into profiling information that I'm imagining will be a separate window with profiling information displayed as a bar graph, with the ability to run different analyses for different hardware timers. We'll need some way of querying for which timers are available, some will be available by standard on any hardware, but most of the interesting ones I believe will be IHV specific.
 
