@@ -142,7 +142,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* All KHR extensions are supported.
+* `VK_KHR_imageless_framebuffer`
 
 ## EXT Extensions
 
@@ -150,8 +150,12 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_buffer_device_address`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
+* `VK_EXT_index_type_uint8`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
+* `VK_EXT_line_rasterization`
+* `VK_EXT_subgroup_size_control`
+* `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
 
@@ -287,6 +291,7 @@ grep '<extension ' vk.xml |
 064    VK_KHR_shader_draw_parameters
 065    VK_EXT_shader_subgroup_ballot
 066    VK_EXT_shader_subgroup_vote
+067    VK_EXT_texture_compression_astc_hdr
 068    VK_EXT_astc_decode_mode
 070    VK_KHR_maintenance1
 071    VK_KHR_device_group_creation
@@ -322,6 +327,7 @@ grep '<extension ' vk.xml |
 103    VK_EXT_depth_clip_enable
 105    VK_EXT_swapchain_colorspace
 106    VK_EXT_hdr_metadata
+109    VK_KHR_imageless_framebuffer
 110    VK_KHR_create_renderpass2
 112    VK_KHR_shared_presentable_image
 113    VK_KHR_external_fence_capabilities
@@ -402,6 +408,7 @@ grep '<extension ' vk.xml |
 222    VK_EXT_scalar_block_layout
 224    VK_GOOGLE_hlsl_functionality1
 225    VK_GOOGLE_decorate_string
+226    VK_EXT_subgroup_size_control
 238    VK_EXT_memory_budget
 239    VK_EXT_memory_priority
 240    VK_KHR_surface_protected_capabilities
@@ -416,7 +423,9 @@ grep '<extension ' vk.xml |
 254    VK_KHR_uniform_buffer_standard_layout
 256    VK_EXT_full_screen_exclusive
 257    VK_EXT_headless_surface
+260    VK_EXT_line_rasterization
 262    VK_EXT_host_query_reset
+266    VK_EXT_index_type_uint8
 277    VK_EXT_shader_demote_to_helper_invocation
 282    VK_EXT_texel_buffer_alignment
 ```
