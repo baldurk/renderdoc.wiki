@@ -143,6 +143,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## KHR Extensions
 
 * `VK_KHR_imageless_framebuffer`
+* `VK_KHR_pipeline_executable_properties`
 
 ## EXT Extensions
 
@@ -162,8 +163,10 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ### AMD
 
 * `VK_AMD_memory_overallocation_behavior`
+* `VK_AMD_pipeline_compiler_control`
 * `VK_AMD_rasterization_order`
 * `VK_AMD_shader_info`
+* `VK_AMD_shader_core_properties2`
 
 ### ANDROID
 
@@ -380,6 +383,7 @@ grep '<extension ' vk.xml |
 179    VK_EXT_external_memory_host
 180    VK_AMD_buffer_marker
 181    VK_KHR_shader_atomic_int64
+184    VK_AMD_pipeline_compiler_control
 185    VK_EXT_calibrated_timestamps
 186    VK_AMD_shader_core_properties
 190    VK_AMD_memory_overallocation_behavior
@@ -409,6 +413,7 @@ grep '<extension ' vk.xml |
 224    VK_GOOGLE_hlsl_functionality1
 225    VK_GOOGLE_decorate_string
 226    VK_EXT_subgroup_size_control
+228    VK_AMD_shader_core_properties2
 238    VK_EXT_memory_budget
 239    VK_EXT_memory_priority
 240    VK_KHR_surface_protected_capabilities
@@ -426,6 +431,7 @@ grep '<extension ' vk.xml |
 260    VK_EXT_line_rasterization
 262    VK_EXT_host_query_reset
 266    VK_EXT_index_type_uint8
+270    VK_KHR_pipeline_executable_properties
 277    VK_EXT_shader_demote_to_helper_invocation
 282    VK_EXT_texel_buffer_alignment
 ```
