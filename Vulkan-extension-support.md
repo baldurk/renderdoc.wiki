@@ -53,6 +53,7 @@
 * `VK_EXT_shader_subgroup_ballot`
 * `VK_EXT_shader_subgroup_vote`
 * `VK_EXT_shader_viewport_index_layer`
+* `VK_EXT_subgroup_size_control`
 * `VK_EXT_swapchain_colorspace`
 * `VK_EXT_texel_buffer_alignment`
 * `VK_EXT_transform_feedback`
@@ -92,6 +93,7 @@
 * `VK_KHR_get_physical_device_properties2`
 * `VK_KHR_get_surface_capabilities2`
 * `VK_KHR_image_format_list`
+* `VK_KHR_imageless_framebuffer`
 * `VK_KHR_incremental_present`
 * `VK_KHR_maintenance1`
 * `VK_KHR_maintenance2`
@@ -143,7 +145,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* `VK_KHR_imageless_framebuffer`
 * `VK_KHR_pipeline_executable_properties`
 
 ## EXT Extensions
@@ -155,7 +156,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
 * `VK_EXT_line_rasterization`
-* `VK_EXT_subgroup_size_control`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
