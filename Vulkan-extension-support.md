@@ -38,6 +38,7 @@
 * `VK_EXT_headless_surface`
 * `VK_EXT_host_query_reset`
 * `VK_EXT_index_type_uint8`
+* `VK_EXT_line_rasterization`
 * `VK_EXT_memory_budget`
 * `VK_EXT_memory_priority`
 * `VK_EXT_pci_bus_info`
@@ -156,7 +157,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_filter_cubic`
-* `VK_EXT_line_rasterization`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
