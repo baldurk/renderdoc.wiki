@@ -99,6 +99,7 @@
 * `VK_KHR_maintenance2`
 * `VK_KHR_maintenance3`
 * `VK_KHR_multiview`
+* `VK_KHR_pipeline_executable_properties`
 * `VK_KHR_push_descriptor`
 * `VK_KHR_relaxed_block_layout`
 * `VK_KHR_sampler_mirror_clamp_to_edge`
@@ -145,7 +146,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* `VK_KHR_pipeline_executable_properties`
+* All KHR extensions are supported
 
 ## EXT Extensions
 
