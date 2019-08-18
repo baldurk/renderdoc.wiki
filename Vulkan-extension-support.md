@@ -41,6 +41,7 @@
 * `VK_EXT_line_rasterization`
 * `VK_EXT_memory_budget`
 * `VK_EXT_memory_priority`
+* `VK_EXT_metal_surface`
 * `VK_EXT_pci_bus_info`
 * `VK_EXT_pipeline_creation_feedback`
 * `VK_EXT_post_depth_coverage`
@@ -211,7 +212,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## WSI for other platforms
 
-* `VK_EXT_metal_surface`
 * `VK_KHR_wayland_surface`
 * `VK_FUCHSIA_imagepipe_surface`
 * `VK_MVK_ios_surface`
