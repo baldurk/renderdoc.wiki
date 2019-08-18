@@ -188,10 +188,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 * `VK_GOOGLE_display_timing`
 
-### MVK
-
-* `VK_MVK_moltenvk`
-
 ### NV
 
 * `VK_NV_clip_space_w_scaling`
@@ -233,6 +229,7 @@ These will never be implemented in their current form.
 * `VK_NVX_device_generated_commands`
 * `VK_NVX_multiview_per_view_attributes`
 * `VK_NVX_image_view_handle`
+* `VK_MVK_moltenvk`
 
 # All extensions
 
