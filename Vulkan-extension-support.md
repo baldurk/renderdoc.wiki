@@ -210,7 +210,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 * `VK_KHR_wayland_surface`
 * `VK_FUCHSIA_imagepipe_surface`
-* `VK_MVK_ios_surface`
 * `VK_NN_vi_surface`
 
 ## Deliberately nsupported extensions
@@ -224,6 +223,7 @@ These will never be implemented in their current form.
 ## Deprecated / experimental / IHV
 
 * `VK_KHR_mir_surface`
+* `VK_MVK_ios_surface`
 * `VK_AMD_draw_indirect_count`
 * `VK_NV_glsl_shader`
 * `VK_NVX_device_generated_commands`
