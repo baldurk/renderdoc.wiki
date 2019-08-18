@@ -173,7 +173,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ### ANDROID
 
 * `VK_ANDROID_external_memory_android_hardware_buffer`
-* `VK_ANDROID_native_buffer`
 
 ### IMG
 
@@ -222,9 +221,10 @@ These will never be implemented in their current form.
 
 ## Deprecated / experimental / IHV
 
+* `VK_AMD_draw_indirect_count`
+* `VK_ANDROID_native_buffer`
 * `VK_KHR_mir_surface`
 * `VK_MVK_ios_surface`
-* `VK_AMD_draw_indirect_count`
 * `VK_NV_glsl_shader`
 * `VK_NVX_device_generated_commands`
 * `VK_NVX_multiview_per_view_attributes`
