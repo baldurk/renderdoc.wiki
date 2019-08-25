@@ -164,6 +164,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ### AMD
 
+* `VK_AMD_device_coherent_memory`
 * `VK_AMD_memory_overallocation_behavior`
 * `VK_AMD_pipeline_compiler_control`
 * `VK_AMD_rasterization_order`
@@ -412,6 +413,7 @@ grep '<extension ' vk.xml |
 225    VK_GOOGLE_decorate_string
 226    VK_EXT_subgroup_size_control
 228    VK_AMD_shader_core_properties2
+230    VK_AMD_device_coherent_memory
 238    VK_EXT_memory_budget
 239    VK_EXT_memory_priority
 240    VK_KHR_surface_protected_capabilities
