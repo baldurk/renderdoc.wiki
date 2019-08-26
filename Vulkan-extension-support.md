@@ -30,6 +30,7 @@
 * `VK_EXT_display_control`
 * `VK_EXT_display_surface_counter`
 * `VK_EXT_external_memory_dma_buf`
+* `VK_EXT_filter_cubic`
 * `VK_EXT_fragment_density_map`
 * `VK_EXT_fragment_shader_interlock`
 * `VK_EXT_full_screen_exclusive`
@@ -64,6 +65,7 @@
 * `VK_EXT_validation_flags`
 * `VK_EXT_vertex_attribute_divisor`
 * `VK_EXT_ycbcr_image_arrays`
+* `VK_IMG_filter_cubic`
 * `VK_KHR_16bit_storage`
 * `VK_KHR_8bit_storage`
 * `VK_KHR_android_surface`
@@ -157,7 +159,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
-* `VK_EXT_filter_cubic`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
@@ -174,10 +175,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ### ANDROID
 
 * `VK_ANDROID_external_memory_android_hardware_buffer`
-
-### IMG
-
-* `VK_IMG_filter_cubic`
 
 ### Intel
 
