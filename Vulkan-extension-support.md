@@ -128,6 +128,7 @@
 * `VK_GGP_frame_token`
 * `VK_GGP_stream_descriptor_surface`
 * `VK_GOOGLE_decorate_string`
+* `VK_GOOGLE_display_timing`
 * `VK_GOOGLE_hlsl_functionality1`
 * `VK_IMG_format_pvrtc`
 * `VK_MVK_macos_surface`
@@ -180,10 +181,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 * `VK_INTEL_shader_integer_functions2`
 * `VK_INTEL_performance_query`
-
-### GOOGLE
-
-* `VK_GOOGLE_display_timing`
 
 ### NV
 
