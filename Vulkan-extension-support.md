@@ -1,6 +1,7 @@
 # Supported extensions
 
 * `VK_AMD_buffer_marker`
+* `VK_AMD_device_coherent_memory`
 * `VK_AMD_display_native_hdr`
 * `VK_AMD_gcn_shader`
 * `VK_AMD_gpu_shader_half_float`
@@ -114,6 +115,7 @@
 * `VK_KHR_shader_draw_parameters`
 * `VK_KHR_shared_presentable_image`
 * `VK_KHR_storage_buffer_storage_class`
+* `VK_KHR_shader_subgroup_extended_types`
 * `VK_KHR_surface`
 * `VK_KHR_surface_protected_capabilities`
 * `VK_KHR_swapchain`
@@ -130,6 +132,7 @@
 * `VK_GOOGLE_decorate_string`
 * `VK_GOOGLE_display_timing`
 * `VK_GOOGLE_hlsl_functionality1`
+* `VK_GOOGLE_user_type`
 * `VK_IMG_format_pvrtc`
 * `VK_MVK_macos_surface`
 * `VK_NV_compute_shader_derivatives`
@@ -166,7 +169,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ### AMD
 
-* `VK_AMD_device_coherent_memory`
 * `VK_AMD_memory_overallocation_behavior`
 * `VK_AMD_pipeline_compiler_control`
 * `VK_AMD_rasterization_order`
@@ -372,6 +374,7 @@ grep '<extension ' vk.xml |
 170    VK_KHR_draw_indirect_count
 171    VK_EXT_filter_cubic
 175    VK_EXT_global_priority
+176    VK_KHR_shader_subgroup_extended_types
 178    VK_KHR_8bit_storage
 179    VK_EXT_external_memory_host
 180    VK_AMD_buffer_marker
@@ -428,4 +431,5 @@ grep '<extension ' vk.xml |
 270    VK_KHR_pipeline_executable_properties
 277    VK_EXT_shader_demote_to_helper_invocation
 282    VK_EXT_texel_buffer_alignment
+290    VK_GOOGLE_user_type
 ```
