@@ -110,6 +110,7 @@
 * `VK_KHR_sampler_mirror_clamp_to_edge`
 * `VK_KHR_sampler_ycbcr_conversion`
 * `VK_KHR_shader_atomic_int64`
+* `VK_KHR_shader_clock`
 * `VK_KHR_shader_float16_int8`
 * `VK_KHR_shader_float_controls`
 * `VK_KHR_shader_draw_parameters`
@@ -154,7 +155,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* All KHR extensions are supported
+* `VK_KHR_timeline_semaphore`
 
 ## EXT Extensions
 
@@ -379,6 +380,7 @@ grep '<extension ' vk.xml |
 179    VK_EXT_external_memory_host
 180    VK_AMD_buffer_marker
 181    VK_KHR_shader_atomic_int64
+182    VK_KHR_shader_clock
 184    VK_AMD_pipeline_compiler_control
 185    VK_EXT_calibrated_timestamps
 186    VK_AMD_shader_core_properties
@@ -397,6 +399,7 @@ grep '<extension ' vk.xml |
 205    VK_NV_shader_image_footprint
 206    VK_NV_scissor_exclusive
 207    VK_NV_device_diagnostic_checkpoints
+208    VK_KHR_timeline_semaphore
 210    VK_INTEL_shader_integer_functions2
 211    VK_INTEL_performance_query
 212    VK_KHR_vulkan_memory_model
