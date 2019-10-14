@@ -117,6 +117,7 @@
 * `VK_KHR_shared_presentable_image`
 * `VK_KHR_storage_buffer_storage_class`
 * `VK_KHR_shader_subgroup_extended_types`
+* `VK_KHR_spirv_1_4`
 * `VK_KHR_surface`
 * `VK_KHR_surface_protected_capabilities`
 * `VK_KHR_swapchain`
@@ -414,6 +415,7 @@ grep '<extension ' vk.xml |
 226    VK_EXT_subgroup_size_control
 228    VK_AMD_shader_core_properties2
 230    VK_AMD_device_coherent_memory
+237    VK_KHR_spirv_1_4
 238    VK_EXT_memory_budget
 239    VK_EXT_memory_priority
 240    VK_KHR_surface_protected_capabilities
