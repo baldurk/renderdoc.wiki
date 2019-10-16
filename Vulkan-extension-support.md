@@ -122,6 +122,7 @@
 * `VK_KHR_surface_protected_capabilities`
 * `VK_KHR_swapchain`
 * `VK_KHR_swapchain_mutable_format`
+* `VK_KHR_timeline_semaphore`
 * `VK_KHR_uniform_buffer_standard_layout`
 * `VK_KHR_variable_pointers`
 * `VK_KHR_vulkan_memory_model`
@@ -156,7 +157,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* `VK_KHR_timeline_semaphore`
+* All KHR extensions supported.
 
 ## EXT Extensions
 
