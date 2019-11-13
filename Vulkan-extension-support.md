@@ -118,13 +118,13 @@
 * `VK_KHR_sampler_ycbcr_conversion`
 * `VK_KHR_shader_atomic_int64`
 * `VK_KHR_shader_clock`
+* `VK_KHR_shader_draw_parameters`
 * `VK_KHR_shader_float16_int8`
 * `VK_KHR_shader_float_controls`
-* `VK_KHR_shader_draw_parameters`
 * `VK_KHR_shared_presentable_image`
-* `VK_KHR_storage_buffer_storage_class`
 * `VK_KHR_shader_subgroup_extended_types`
 * `VK_KHR_spirv_1_4`
+* `VK_KHR_storage_buffer_storage_class`
 * `VK_KHR_surface`
 * `VK_KHR_surface_protected_capabilities`
 * `VK_KHR_swapchain`
@@ -133,6 +133,7 @@
 * `VK_KHR_uniform_buffer_standard_layout`
 * `VK_KHR_variable_pointers`
 * `VK_KHR_vulkan_memory_model`
+* `VK_KHR_wayland_surface`
 * `VK_KHR_win32_keyed_mutex`
 * `VK_KHR_win32_surface`
 * `VK_KHR_xcb_surface`
@@ -207,7 +208,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## WSI for other platforms
 
-* `VK_KHR_wayland_surface`
 * `VK_FUCHSIA_imagepipe_surface`
 * `VK_NN_vi_surface`
 
