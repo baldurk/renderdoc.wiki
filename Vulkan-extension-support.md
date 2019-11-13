@@ -158,7 +158,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* All KHR extensions supported.
+* `VK_KHR_separate_depth_stencil_layouts`
 
 ## EXT Extensions
 
@@ -421,6 +421,7 @@ grep '<extension ' vk.xml |
 239    VK_EXT_memory_priority
 240    VK_KHR_surface_protected_capabilities
 241    VK_NV_dedicated_allocation_image_aliasing
+242    VK_KHR_separate_depth_stencil_layouts
 245    VK_EXT_buffer_device_address
 247    VK_EXT_separate_stencil_usage
 248    VK_EXT_validation_features
