@@ -113,6 +113,7 @@
 * `VK_KHR_maintenance2`
 * `VK_KHR_maintenance3`
 * `VK_KHR_multiview`
+* `VK_KHR_performance_query`
 * `VK_KHR_pipeline_executable_properties`
 * `VK_KHR_push_descriptor`
 * `VK_KHR_relaxed_block_layout`
@@ -336,6 +337,7 @@ grep '<extension ' vk.xml |
 114    VK_KHR_external_fence
 115    VK_KHR_external_fence_win32
 116    VK_KHR_external_fence_fd
+117    VK_KHR_performance_query
 118    VK_KHR_maintenance2
 120    VK_KHR_get_surface_capabilities2
 121    VK_KHR_variable_pointers
@@ -433,6 +435,7 @@ grep '<extension ' vk.xml |
 254    VK_KHR_uniform_buffer_standard_layout
 256    VK_EXT_full_screen_exclusive
 257    VK_EXT_headless_surface
+258    VK_KHR_buffer_device_address
 260    VK_EXT_line_rasterization
 262    VK_EXT_host_query_reset
 266    VK_EXT_index_type_uint8
