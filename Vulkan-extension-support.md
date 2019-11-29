@@ -17,6 +17,7 @@
 * `VK_AMD_texture_gather_bias_lod`
 * `VK_EXT_acquire_xlib_display`
 * `VK_EXT_astc_decode_mode`
+* `VK_EXT_buffer_device_address`
 * `VK_EXT_calibrated_timestamps`
 * `VK_EXT_conditional_rendering`
 * `VK_EXT_conservative_rasterization`
@@ -78,6 +79,7 @@
 * `VK_KHR_8bit_storage`
 * `VK_KHR_android_surface`
 * `VK_KHR_bind_memory2`
+* `VK_KHR_buffer_device_address`
 * `VK_KHR_create_renderpass2`
 * `VK_KHR_dedicated_allocation`
 * `VK_KHR_depth_stencil_resolve`
@@ -163,7 +165,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## EXT Extensions
 
 * `VK_EXT_blend_operation_advanced`
-* `VK_EXT_buffer_device_address`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
