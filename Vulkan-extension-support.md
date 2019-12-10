@@ -61,6 +61,7 @@
 * `VK_EXT_subgroup_size_control`
 * `VK_EXT_swapchain_colorspace`
 * `VK_EXT_texel_buffer_alignment`
+* `VK_EXT_tooling_info`
 * `VK_EXT_transform_feedback`
 * `VK_EXT_validation_cache`
 * `VK_EXT_validation_features`
@@ -426,6 +427,7 @@ grep '<extension ' vk.xml |
 241    VK_NV_dedicated_allocation_image_aliasing
 242    VK_KHR_separate_depth_stencil_layouts
 245    VK_EXT_buffer_device_address
+246    VK_EXT_tooling_info
 247    VK_EXT_separate_stencil_usage
 248    VK_EXT_validation_features
 250    VK_NV_cooperative_matrix
