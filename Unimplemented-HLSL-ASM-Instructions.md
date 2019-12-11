@@ -7,12 +7,6 @@ The rest of these are probably hard to implement, or I'm missing dependencies (l
 * [OPCODE_CALLC](http://msdn.microsoft.com/en-us/library/windows/desktop/hh446847(v=vs.85).aspx)
 * [OPCODE_RET](http://msdn.microsoft.com/en-us/library/windows/desktop/hh447216(v=vs.85).aspx) (this assumes that we don't have a 'callstack' of function calls to return from, and ends the shader currently)
 
-# Attribute instructions
-
-* [OPCODE_EVAL_SNAPPED](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471394(v=vs.85).aspx)
-* [OPCODE_EVAL_SAMPLE_INDEX](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471395(v=vs.85).aspx)
-* [OPCODE_EVAL_CENTROID](http://msdn.microsoft.com/en-us/library/windows/desktop/ff471394(v=vs.85).aspx)
-
 # Geometry instructions
 
 * [OPCODE_CUT](http://msdn.microsoft.com/en-us/library/windows/desktop/hh446866(v=vs.85).aspx)
