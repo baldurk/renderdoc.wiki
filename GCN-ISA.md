@@ -18,7 +18,7 @@ To obtain the DLL, follow these steps:
 2. Then run the exe which will self-extract to somewhere temporary on your computer.
 3. The rest of the installer may fail if it does not detect AMD hardware on your machine, this is fine. Go to the extracted folder.
 4. Inside the folder under `Config/` read the license agreement and ensure you agree to it.
-5. Go inside `Packages/Drivers/Display/` and keep going down until you find the set of dlls. Currently this is under `Packages/Drivers/Display/WT6A_INF/B315169`.
+5. Go inside `Packages/Drivers/Display/` and keep going down until you find the set of dlls. Currently this is under `Packages/Drivers/Display/WT6A_INF/B351278`.
 6. Copy `atidxx64.dll` (or if you're running a 32-bit build of RenderDoc then `atidxx32.dll`) and place it next to `amdspv.exe` in your plugins folder. For an installed or extracted build of RenderDoc this is in `plugins/amd/isa/` in the root folder, or if you are compiling locally it will be wherever you have the plugins folder.
 
 # Local builds
