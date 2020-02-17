@@ -126,6 +126,7 @@
 * `VK_KHR_shader_draw_parameters`
 * `VK_KHR_shader_float16_int8`
 * `VK_KHR_shader_float_controls`
+* `VK_KHR_shader_non_semantic_info`
 * `VK_KHR_shared_presentable_image`
 * `VK_KHR_shader_subgroup_extended_types`
 * `VK_KHR_spirv_1_4`
@@ -446,4 +447,5 @@ grep '<extension ' vk.xml |
 277    VK_EXT_shader_demote_to_helper_invocation
 282    VK_EXT_texel_buffer_alignment
 290    VK_GOOGLE_user_type
+294    VK_KHR_shader_non_semantic_info
 ```
