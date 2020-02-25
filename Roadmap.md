@@ -36,9 +36,6 @@ I think all of the tasks here are understandable but let me know if anything is 
   * The texture viewer doesn't currently allow you to drop more than one texture tab side-by-side. This would be very valuable to compare two textures or view a whole gbuffer, and should be supported.
   * The texture list is rather anemic. It should probably be split out to a separate window, and have more flexible filtering support, thumbnail previews (either of one highlighted texture or a thumbnail grid).
 
-* API view
-  * The callstack pane splitter doesn't drag up from the bottom, you have to double click it (because that's how the underlying control works). :star: **small task**
-
 * Timeline bar
   * The current texture usage bar is good but could be expanded to be able to show the dependencies and dependents for a drawcall (ie. anything that uses as input the outputs of this draw, or vice-versa, and recursively).
   * The texture usage markers need to scale better, currently important markers can be missed because they're skipped drawing as too close to another, when you're zoomed out. There's not necessarily enough room for all of them, but there needs to be some indication.
@@ -56,12 +53,9 @@ I think all of the tasks here are understandable but let me know if anything is 
 
 * Within the D3D driver whenever we need to do some operations that will change state we push and pop the entire D3D state vector. If this becomes a bottleneck at any point (either for overlay in-process or in the UI somewhere) there should be a selective push/pop tracker that will only restore the state that's modified (possibly a small subset).
 * Drawcall timers are still not accurate, needs more investigation as to how to get truly reliable timestamps out.
-* It would be good to expose the existing functionality to get texture data back - probably with an option to have it block-decompressed for you. This would be useful for automated use of RenderDoc - both for end users and for testing during dev.
 * The UI in general is fairly synchronous. This isn't too much of a problem on a small log locally, but on large logs or especially replaying remotely (across a network) the UI can become sluggish and unresponsive. There are a few things that can be done to mitigate this:
   * The UI shouldn't try to synchronously paint anything - any Invoke() calls right now to render to the screen should be asynchronous.
   * Any requests/paints/etc should be able to be cancelled or discarded so that e.g. the user doesn't have to wait for the whole UI to update and paint after changing event before they can switch to a new event. This would allow faster jumping when people don't need to see the results and are just browsing.
-  * For long UI operations there should be a spinner or progress bar that shows progress (especially for long tasks like shader debugging), so that the UI can be responsive while the user is aware that something is happening.
-  * For the network specifically, I suspect that caching contents locally on each end and transferring only the delta to a rect/region that has changed would speed things up. For drawing small objects without much screen coverage this could change the data that needs to be transferred by an order of magnitude.
 * Every time we replay part of a frame, we apply the initial contents of all resources to ensure we have a clean start. For some (many) resources, they haven't changed in the frame at all so this initial contents apply is redundant and wastes time. :star: **small task**
 
 ## New Features
@@ -70,15 +64,11 @@ I think all of the tasks here are understandable but let me know if anything is 
 * [Attaching to running programs](Attaching-to-running-programs)
 * [The Render Doctor](Render-Doctor) (High-level performance/hazard/bug analysis)
 
-* Any parameters specified at creation generally aren't visible in renderdoc, unless they correspond to some aspect of the current pipeline state. In particular handling of texture views that cast the format or only show part of a resource (some mips, some slices) aren't handled very gracefully.
 * The texture viewer needs a kind of 'sticky' mode, where you can select a pixel and it will do its best to continue showing that pixel so you can flip between inputs and outputs, or between targets, etc, to trace a pixel through the frame.
 * A new overlay for the texture viewer to display mip usage over an object. One difficulty in this is getting the uv mapping, since there are no guarantees about which pixel shader input should be used as UVs (there may not even be one). This is also non-trivial on the UI side because you'd need to be able to choose the texture slot - maybe the overlay dropdown should have nested options?
 * Related to the above, an overlay on textures instead of on outputs that shows the unwrapped model in UV space mapped to the texture. Same problem as the mip usage overlay - how to determine the UV inputs to the pixel shader in the general case.
 * Quick-diagnosing overlays like stencil/depth test fail for backface culling, write mask or potentially blending/blend mode. :star: **small task**
 * You should be able to visualise cubemaps either by viewing them as a flat cube from the inside (standard lookup), or by placing them onto a cube or sphere that you can look at/spin around. :star: **small task**
-* Export options in the mesh viewer should be expanded. The only difficulty with these is marking up streams like UVs etc but this can be done by educated guesswork or configuration.
-  * Export to OBJ format :star: **small task**
-  * Export to FBX :star: **small task**
 * Much requested feature - highlighting redundant api calls. We have all the data we need as we already track the pipeline state, so all we need to do is note down per api event whether the pipeline state that it's modifying has changed. Then figure out a [UI to display it](Render-Doctor) in a friendly manner :).
 * The ability to diff two events against each other. This would be particularly powerful if you could do this between two captures, and it would tell you the difference in state, textures bound, shaders bound, etc. Would also be really powerful in combination with automation support - in theory you could have a script that takes two captures perhaps from a regression test, and diff them down to tell you exactly what part of the rendering changed.
 * There currently isn't anything like this, but having a more advanced overlay in-process might be desirable to some - e.g. a bit more timing/performance information for people using RenderDoc as a profiler (when that is practical). It would speed the iteration loop rather than having to capture + analyse all the time. However, maybe many people have this kind of thing built-in and it wouldn't be useful?
