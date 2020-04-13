@@ -14,11 +14,11 @@ The D3D11 and D3D12 disassembly requires a DLL from the AMD driver package which
 
 To obtain the DLL, follow these steps:
 
-1. Download the latest AMD driver package from http://support.amd.com - currently this is available [here](http://support.amd.com/en-us/download/desktop?os=Windows+10+-+64).
+1. Download the latest AMD driver package for Windows 10 from http://support.amd.com - the latest at time of writing is [20.4.1 here](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-20-4-1). If you download the installer for windows 7 you'll need to uncompress the DLL with `expand`, so avoid that.
 2. Then run the exe which will self-extract to somewhere temporary on your computer.
 3. The rest of the installer may fail if it does not detect AMD hardware on your machine, this is fine. Go to the extracted folder.
 4. Inside the folder under `Config/` read the license agreement and ensure you agree to it.
-5. Go inside `Packages/Drivers/Display/` and keep going down until you find the set of dlls. Currently this is under `Packages/Drivers/Display/WT6A_INF/B351278`.
+5. Go inside `Packages/Drivers/Display/` and keep going down until you find the set of dlls. Currently this is under `Packages/Drivers/Display/WT6A_INF/B353558`.
 6. Copy `atidxx64.dll` (or if you're running a 32-bit build of RenderDoc then `atidxx32.dll`) and place it next to `amdspv.exe` in your plugins folder. For an installed or extracted build of RenderDoc this is in `plugins/amd/isa/` in the root folder, or if you are compiling locally it will be wherever you have the plugins folder.
 
 # Local builds
