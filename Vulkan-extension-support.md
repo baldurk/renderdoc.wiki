@@ -172,6 +172,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
+* `VK_EXT_pipeline_creation_cache_control`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
@@ -201,6 +202,8 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_NV_coverage_reduction_mode`
 * `VK_NV_dedicated_allocation_image_aliasing`
 * `VK_NV_device_diagnostic_checkpoints`
+* `VK_NV_device_diagnostics_config`
+* `VK_NV_device_generated_commands`
 * `VK_NV_fill_rectangle`
 * `VK_NV_fragment_coverage_to_color`
 * `VK_NV_framebuffer_mixed_samples`
@@ -210,6 +213,11 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_NV_shader_sm_builtins`
 * `VK_NV_shading_rate_image`
 * `VK_NV_viewport_swizzle`
+
+## Qualcomm
+
+* `VK_QCOM_render_pass_store_ops`
+* `VK_QCOM_render_pass_transform`
 
 ## WSI for other platforms
 
@@ -445,7 +453,12 @@ grep '<extension ' vk.xml |
 266    VK_EXT_index_type_uint8
 270    VK_KHR_pipeline_executable_properties
 277    VK_EXT_shader_demote_to_helper_invocation
+278    VK_NV_device_generated_commands
 282    VK_EXT_texel_buffer_alignment
+283    VK_QCOM_render_pass_transform
 290    VK_GOOGLE_user_type
 294    VK_KHR_shader_non_semantic_info
+298    VK_EXT_pipeline_creation_cache_control
+301    VK_NV_device_diagnostics_config
+302    VK_QCOM_render_pass_store_ops
 ```
