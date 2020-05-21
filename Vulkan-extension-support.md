@@ -169,10 +169,13 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## EXT Extensions
 
 * `VK_EXT_blend_operation_advanced`
+* `VK_EXT_custom_border_color`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_pipeline_creation_cache_control`
+* `VK_EXT_private_data`
+* `VK_EXT_robustness2`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
@@ -216,6 +219,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## Qualcomm
 
+* `VK_QCOM_render_pass_shader_resolve`
 * `VK_QCOM_render_pass_store_ops`
 * `VK_QCOM_render_pass_transform`
 
@@ -390,6 +394,7 @@ grep '<extension ' vk.xml |
 169    VK_KHR_maintenance3
 170    VK_KHR_draw_indirect_count
 171    VK_EXT_filter_cubic
+172    VK_QCOM_render_pass_shader_resolve
 175    VK_EXT_global_priority
 176    VK_KHR_shader_subgroup_extended_types
 178    VK_KHR_8bit_storage
@@ -456,8 +461,11 @@ grep '<extension ' vk.xml |
 278    VK_NV_device_generated_commands
 282    VK_EXT_texel_buffer_alignment
 283    VK_QCOM_render_pass_transform
+287    VK_EXT_robustness2
+288    VK_EXT_custom_border_color
 290    VK_GOOGLE_user_type
 294    VK_KHR_shader_non_semantic_info
+296    VK_EXT_private_data
 298    VK_EXT_pipeline_creation_cache_control
 301    VK_NV_device_diagnostics_config
 302    VK_QCOM_render_pass_store_ops
