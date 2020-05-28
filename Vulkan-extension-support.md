@@ -21,6 +21,7 @@
 * `VK_EXT_calibrated_timestamps`
 * `VK_EXT_conditional_rendering`
 * `VK_EXT_conservative_rasterization`
+* `VK_EXT_custom_border_color`
 * `VK_EXT_debug_marker`
 * `VK_EXT_debug_report`
 * `VK_EXT_debug_utils`
@@ -170,7 +171,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## EXT Extensions
 
 * `VK_EXT_blend_operation_advanced`
-* `VK_EXT_custom_border_color`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_pipeline_creation_cache_control`
