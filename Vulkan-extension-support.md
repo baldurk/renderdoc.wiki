@@ -49,8 +49,11 @@
 * `VK_EXT_metal_surface`
 * `VK_EXT_pci_bus_info`
 * `VK_EXT_pipeline_creation_feedback`
+* `VK_EXT_pipeline_creation_cache_control`
 * `VK_EXT_post_depth_coverage`
+* `VK_EXT_private_data`
 * `VK_EXT_queue_family_foreign`
+* `VK_EXT_robustness2`
 * `VK_EXT_sample_locations`
 * `VK_EXT_sampler_filter_minmax`
 * `VK_EXT_scalar_block_layout`
@@ -173,9 +176,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_blend_operation_advanced`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
-* `VK_EXT_pipeline_creation_cache_control`
-* `VK_EXT_private_data`
-* `VK_EXT_robustness2`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
