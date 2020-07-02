@@ -174,6 +174,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## EXT Extensions
 
 * `VK_EXT_blend_operation_advanced`
+* `VK_EXT_extended_dynamic_state`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_texture_compression_astc_hdr`
@@ -456,6 +457,7 @@ grep '<extension ' vk.xml |
 260    VK_EXT_line_rasterization
 262    VK_EXT_host_query_reset
 266    VK_EXT_index_type_uint8
+268    VK_EXT_extended_dynamic_state
 270    VK_KHR_pipeline_executable_properties
 277    VK_EXT_shader_demote_to_helper_invocation
 278    VK_NV_device_generated_commands
