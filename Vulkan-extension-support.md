@@ -32,6 +32,7 @@
 * `VK_EXT_discard_rectangles`
 * `VK_EXT_display_control`
 * `VK_EXT_display_surface_counter`
+* `VK_EXT_extended_dynamic_state`
 * `VK_EXT_external_memory_dma_buf`
 * `VK_EXT_filter_cubic`
 * `VK_EXT_fragment_density_map`
@@ -174,7 +175,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 ## EXT Extensions
 
 * `VK_EXT_blend_operation_advanced`
-* `VK_EXT_extended_dynamic_state`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_texture_compression_astc_hdr`
