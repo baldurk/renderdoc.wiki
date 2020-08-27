@@ -174,9 +174,13 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## EXT Extensions
 
+* `VK_EXT_4444_formats`
 * `VK_EXT_blend_operation_advanced`
 * `VK_EXT_external_memory_host`
+* `VK_EXT_fragment_density_map2`
 * `VK_EXT_image_drm_format_modifier`
+* `VK_EXT_image_robustness`
+* `VK_EXT_shader_atomic_float`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
@@ -226,6 +230,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## WSI for other platforms
 
+* `VK_EXT_directfb_surface`
 * `VK_FUCHSIA_imagepipe_surface`
 * `VK_NN_vi_surface`
 
@@ -455,6 +460,7 @@ grep '<extension ' vk.xml |
 257    VK_EXT_headless_surface
 258    VK_KHR_buffer_device_address
 260    VK_EXT_line_rasterization
+261    VK_EXT_shader_atomic_float
 262    VK_EXT_host_query_reset
 266    VK_EXT_index_type_uint8
 268    VK_EXT_extended_dynamic_state
@@ -471,4 +477,8 @@ grep '<extension ' vk.xml |
 298    VK_EXT_pipeline_creation_cache_control
 301    VK_NV_device_diagnostics_config
 302    VK_QCOM_render_pass_store_ops
+333    VK_EXT_fragment_density_map2
+336    VK_EXT_image_robustness
+341    VK_EXT_4444_formats
+347    VK_EXT_directfb_surface
 ```
