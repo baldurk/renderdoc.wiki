@@ -15,6 +15,7 @@
 * `VK_AMD_shader_image_load_store_lod`
 * `VK_AMD_shader_trinary_minmax`
 * `VK_AMD_texture_gather_bias_lod`
+* `VK_ANDROID_external_memory_android_hardware_buffer`
 * `VK_EXT_acquire_xlib_display`
 * `VK_EXT_astc_decode_mode`
 * `VK_EXT_buffer_device_address`
@@ -192,10 +193,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_AMD_rasterization_order`
 * `VK_AMD_shader_info`
 * `VK_AMD_shader_core_properties2`
-
-### ANDROID
-
-* `VK_ANDROID_external_memory_android_hardware_buffer`
 
 ### Intel
 
