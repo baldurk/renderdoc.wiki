@@ -43,6 +43,7 @@
 * `VK_EXT_hdr_metadata`
 * `VK_EXT_headless_surface`
 * `VK_EXT_host_query_reset`
+* `VK_EXT_image_robustness`
 * `VK_EXT_index_type_uint8`
 * `VK_EXT_inline_uniform_block`
 * `VK_EXT_line_rasterization`
@@ -60,7 +61,9 @@
 * `VK_EXT_sampler_filter_minmax`
 * `VK_EXT_scalar_block_layout`
 * `VK_EXT_separate_stencil_usage`
+* `VK_EXT_shader_atomic_float`
 * `VK_EXT_shader_demote_to_helper_invocation`
+* `VK_EXT_shader_image_atomic_int64`
 * `VK_EXT_shader_stencil_export`
 * `VK_EXT_shader_subgroup_ballot`
 * `VK_EXT_shader_subgroup_vote`
@@ -88,6 +91,7 @@
 * `VK_KHR_android_surface`
 * `VK_KHR_bind_memory2`
 * `VK_KHR_buffer_device_address`
+* `VK_KHR_copy_commands2`
 * `VK_KHR_create_renderpass2`
 * `VK_KHR_dedicated_allocation`
 * `VK_KHR_depth_stencil_resolve`
@@ -136,6 +140,7 @@
 * `VK_KHR_shader_non_semantic_info`
 * `VK_KHR_shared_presentable_image`
 * `VK_KHR_shader_subgroup_extended_types`
+* `VK_KHR_shader_terminate_invocation`
 * `VK_KHR_spirv_1_4`
 * `VK_KHR_storage_buffer_storage_class`
 * `VK_KHR_surface`
@@ -171,9 +176,7 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* `VK_KHR_copy_commands2`
 * `VK_KHR_fragment_shading_rate`
-* `VK_KHR_shader_terminate_invocation`
 
 ## EXT Extensions
 
@@ -183,9 +186,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_external_memory_host`
 * `VK_EXT_fragment_density_map2`
 * `VK_EXT_image_drm_format_modifier`
-* `VK_EXT_image_robustness`
-* `VK_EXT_shader_atomic_float`
-* `VK_EXT_shader_image_atomic_int64`
 * `VK_EXT_texture_compression_astc_hdr`
 
 ## Platform/IHV Extensions
