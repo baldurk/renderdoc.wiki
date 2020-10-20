@@ -187,7 +187,6 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 * `VK_EXT_shader_atomic_float`
 * `VK_EXT_shader_image_atomic_int64`
 * `VK_EXT_texture_compression_astc_hdr`
-* `VK_EXT_vertex_attribute_aliasing`
 
 ## Platform/IHV Extensions
 
@@ -488,5 +487,4 @@ grep '<extension ' vk.xml |
 338    VK_KHR_copy_commands2
 341    VK_EXT_4444_formats
 347    VK_EXT_directfb_surface
-356    VK_EXT_vertex_attribute_aliasing
 ```
