@@ -171,18 +171,23 @@ KHR extensions will definitely be implemented. EXT extensions are likely to be i
 
 ## KHR Extensions
 
-* All supported!
+* `VK_KHR_copy_commands2`
+* `VK_KHR_fragment_shading_rate`
+* `VK_KHR_shader_terminate_invocation`
 
 ## EXT Extensions
 
 * `VK_EXT_4444_formats`
 * `VK_EXT_blend_operation_advanced`
+* `VK_EXT_device_memory_report`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_fragment_density_map2`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_image_robustness`
 * `VK_EXT_shader_atomic_float`
+* `VK_EXT_shader_image_atomic_int64`
 * `VK_EXT_texture_compression_astc_hdr`
+* `VK_EXT_vertex_attribute_aliasing`
 
 ## Platform/IHV Extensions
 
@@ -430,14 +435,17 @@ grep '<extension ' vk.xml |
 213    VK_EXT_pci_bus_info
 214    VK_AMD_display_native_hdr
 215    VK_FUCHSIA_imagepipe_surface
+216    VK_KHR_shader_terminate_invocation
 218    VK_EXT_metal_surface
 219    VK_EXT_fragment_density_map
 222    VK_EXT_scalar_block_layout
 224    VK_GOOGLE_hlsl_functionality1
 225    VK_GOOGLE_decorate_string
 226    VK_EXT_subgroup_size_control
+227    VK_KHR_fragment_shading_rate
 228    VK_AMD_shader_core_properties2
 230    VK_AMD_device_coherent_memory
+235    VK_EXT_shader_image_atomic_int64
 237    VK_KHR_spirv_1_4
 238    VK_EXT_memory_budget
 239    VK_EXT_memory_priority
@@ -466,6 +474,7 @@ grep '<extension ' vk.xml |
 278    VK_NV_device_generated_commands
 282    VK_EXT_texel_buffer_alignment
 283    VK_QCOM_render_pass_transform
+285    VK_EXT_device_memory_report
 287    VK_EXT_robustness2
 288    VK_EXT_custom_border_color
 290    VK_GOOGLE_user_type
@@ -476,6 +485,8 @@ grep '<extension ' vk.xml |
 302    VK_QCOM_render_pass_store_ops
 333    VK_EXT_fragment_density_map2
 336    VK_EXT_image_robustness
+338    VK_KHR_copy_commands2
 341    VK_EXT_4444_formats
 347    VK_EXT_directfb_surface
+356    VK_EXT_vertex_attribute_aliasing
 ```
