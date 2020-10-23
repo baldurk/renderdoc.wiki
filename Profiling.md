@@ -1,8 +1,6 @@
-Profiling support in RenderDoc is currently minimal. This should change :).
+RenderDoc is not a profiler, it is a debugger. Currently there are no plans to make RenderDoc support profiling workflows as this would be a very large amount of work and there's currently no resources to do so. Without commitment to fully and properly support profiling, adding features in piece-meal is not desired so at the moment profiling features are actively rejected. If at some point in the future that situation changes, profiling would be a welcome addition.
 
-At the moment the profiling is limited to clicking 'time' in the event browser to get per-drawcall timings. RenderDoc also allows viewing performance counters across capture events, at the moment with support for AMD's GPA library and NVIDIA's NvPerfKit. See [Performance Counter Viewer](https://github.com/baldurk/renderdoc/blob/v1.x/docs/window/performance_counter_viewer.rst) in the docs for more details. While this is fairly decent and should stay, we really need dedicated windows and UI for profiling.
-
-The remaining following text was written in April 2014, but remains relevant:
+The remaining following text was written in April 2014, as a plan for future features were more resources available to work on them:
 
 -------------------------------------
 
