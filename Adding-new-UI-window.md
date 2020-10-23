@@ -1,4 +1,4 @@
-# This page is quite out of date - it is left here only for archival reasons until it can be updated
+# This page is quite out of date - it is left here only for archival reasons
 
 Adding a new UI window is fairly straight forward, and you can look at some of the simpler ones like `APIInspector` to see how it's done.
 
