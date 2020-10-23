@@ -1,3 +1,5 @@
+# This page is quite out of date - it is left here only for archival reasons
+
 The texture overlays (depth test, stencil test, wireframe etc) are a fairly simple application of replaying a log and doing some simple analysis on it.
 
 These are implemented by configuring the `TextureDisplay` passed to the `ReplayOutput` corresponding to the texture viewer's output. In it you can set the overlay member to one of the enum values. This then gets implemented wherever the driver implements it (handled by the `RemoteDriver`).
