@@ -1,3 +1,5 @@
+# This page is out of date! See [the documentation](https://renderdoc.org/docs/behind_scenes/opengl_support.html) for more up to date information
+
 # Platform Support
 
 * Windows and linux support is as complete as it gets, not quite on par with D3D11 yet but approaching it as things improve.
