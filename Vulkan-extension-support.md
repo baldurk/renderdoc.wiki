@@ -172,7 +172,7 @@
 
 # Possible future supported extensions
 
-KHR extensions will definitely be implemented. EXT extensions are likely to be implemented in future but current plans or priorities may vary. Vendor extensions likely won't but could be given demand/ease of implementation.
+KHR extensions will definitely be implemented at some point, though KHR extensions that entail a large amount of work may be deferred. EXT extensions are likely to be implemented in future but current plans or priorities may vary. Vendor extensions likely won't be supported but could be upon request given how much demand there is and ease of implementation.
 
 ## KHR Extensions
 
