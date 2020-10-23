@@ -10,15 +10,12 @@ I think all of the tasks here are understandable but let me know if anything is 
 
 ## API
 
-* [Vulkan](Vulkan-API-Support)
-* [OpenGL](OpenGL)
-* [DirectX 9](DirectX9)
-* DirectX 12
+* Metal support is not currently planned, though this may change in future. In particular if someone was able to help with issues specific to apple platforms (not necessarily API-specific but platform-specific) this may be more practical.
+* DirectX 9 and older versions are not planned to ever be supported. There is almost no new software being written using DX9 which makes the large amount of work not worthwhile.
 
 ## Platforms
 
-* [Linux](Linux-and-OS-X-support)
-* [OS X](Linux-and-OS-X-support)
+* Apple platforms are not currently supported. OS X nightly builds are currently still created as of the time of writing, but they are explicitly unsupported and there's no current plan to change this.
 
 ## Improvements to existing functionality
 
@@ -34,7 +31,7 @@ I think all of the tasks here are understandable but let me know if anything is 
 
 * Texture Viewer
   * The texture viewer doesn't currently allow you to drop more than one texture tab side-by-side. This would be very valuable to compare two textures or view a whole gbuffer, and should be supported.
-  * The texture list is rather anemic. It should probably be split out to a separate window, and have more flexible filtering support, thumbnail previews (either of one highlighted texture or a thumbnail grid).
+  * The texture list should perhaps be split out to a separate window with thumbnail previews.
 
 * Timeline bar
   * The current texture usage bar is good but could be expanded to be able to show the dependencies and dependents for a drawcall (ie. anything that uses as input the outputs of this draw, or vice-versa, and recursively).
