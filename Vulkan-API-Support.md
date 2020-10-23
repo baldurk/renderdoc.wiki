@@ -1,3 +1,5 @@
+# This page is out of date! See [the documentation](https://renderdoc.org/docs/behind_scenes/vulkan_support.html) for more up to date information
+
 # Vulkan
 
 This page details the current Vulkan support within RenderDoc, which features are implemented and any caveats or details you need to know about.
