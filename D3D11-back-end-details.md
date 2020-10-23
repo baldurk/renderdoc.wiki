@@ -1,3 +1,5 @@
+# This page is quite out of date - it is left here only for archival reasons
+
 This document contains all the implementation details, weird foibles, potential problems, notes and everything necessary (hopefully!) to understand the D3D11 back end.
 
 This document is long. Seriously. I've written up a lot of information to try and make everything clear, so it will be dry reading - I've split it up by section so hopefully if you're only interested in one aspect you can check it out alone.
