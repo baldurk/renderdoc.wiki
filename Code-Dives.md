@@ -1,3 +1,5 @@
+# Note this page is quite out of date! this information is still accurate at a high level but may be misleading.
+
 [Coding Style](Coding-Style)
 
 The UI structure in general is fairly straightforward if you are familiar with it as a user.
@@ -7,9 +9,4 @@ The core project is more complex to understand, and a general code structure pre
 It's available as a [pdf](http://renderdoc.org/RenderDoc_organisation_05_2014.pdf) and a [pptx](http://renderdoc.org/RenderDoc_organisation_05_2014.pptx), both with speaker notes.
 
 * [Adding new UI window](Adding-new-UI-window)
-* [Auto crash reports](Auto-crash-reports)
-* [Pipeline state and shader reflection](Pipeline-state-and-shader-reflection)
-* [Shader Debugging](Shader-Debugging)
-* [Fetching pixel data](Fetching-pixel-data)
 * [D3D11 back end details](D3D11-back-end-details)
-* [Capture file format & Serialising guidelines](Capture-File-Format)
