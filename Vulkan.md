@@ -20,4 +20,4 @@ For Vulkan I make use of the excellent layered debugging system in the API, and 
 
 ## Current support
 
-For more details about the current support of Vulkan in RenderDoc, go to [this page](Vulkan-API-Support), which will be kept up to date as new features and support are added.
+For more details about the current support of Vulkan in RenderDoc, go to [this page](https://renderdoc.org/docs/behind_scenes/vulkan_support.html), which will be kept up to date as new features and support are added.
