@@ -178,6 +178,16 @@ KHR extensions will definitely be implemented at some point, though KHR extensio
 
 * `VK_KHR_fragment_shading_rate`
 
+## KHR Ray tracing extensions
+
+Ray tracing extensions are now standard and will likely be supported at some point in the future, but they are an immense amount of work to properly support with meaningful tooling - i.e. more than simple raw capture/replay. Because of this and because they are still quite a niche feature they are not a priority to support and will not be until there is enough resources to properly support them, either from myself or an external contributor.
+
+* `VK_KHR_acceleration_structure`
+* `VK_KHR_ray_tracing_pipeline`
+* `VK_KHR_ray_query`
+* `VK_KHR_deferred_host_operations`
+* `VK_KHR_pipeline_library`
+
 ## EXT Extensions
 
 * `VK_EXT_4444_formats`
@@ -187,6 +197,7 @@ KHR extensions will definitely be implemented at some point, though KHR extensio
 * `VK_EXT_fragment_density_map2`
 * `VK_EXT_image_drm_format_modifier`
 * `VK_EXT_texture_compression_astc_hdr`
+* `VK_EXT_vertex_attribute_aliasing`
 
 ## Platform/IHV Extensions
 
@@ -215,6 +226,7 @@ KHR extensions will definitely be implemented at some point, though KHR extensio
 * `VK_NV_device_generated_commands`
 * `VK_NV_fill_rectangle`
 * `VK_NV_fragment_coverage_to_color`
+* `VK_NV_fragment_shading_rate_enums`
 * `VK_NV_framebuffer_mixed_samples`
 * `VK_NV_mesh_shader`
 * `VK_NV_representative_fragment_test`
@@ -228,12 +240,19 @@ KHR extensions will definitely be implemented at some point, though KHR extensio
 * `VK_QCOM_render_pass_shader_resolve`
 * `VK_QCOM_render_pass_store_ops`
 * `VK_QCOM_render_pass_transform`
+* `VK_QCOM_rotated_copy_commands`
+
+## Valve
+
+* `VK_VALVE_mutable_descriptor_type`
 
 ## WSI for other platforms
 
 * `VK_EXT_directfb_surface`
 * `VK_FUCHSIA_imagepipe_surface`
 * `VK_NN_vi_surface`
+* `VK_NV_acquire_winrt_display`
+* `VK_QNX_screen_surface`
 
 ## Deliberately nsupported extensions
 
@@ -385,6 +404,7 @@ grep '<extension ' vk.xml |
 148    VK_KHR_image_format_list
 149    VK_EXT_blend_operation_advanced
 150    VK_NV_fragment_coverage_to_color
+151    VK_KHR_acceleration_structure
 153    VK_NV_framebuffer_mixed_samples
 154    VK_NV_fill_rectangle
 155    VK_NV_shader_sm_builtins
@@ -468,6 +488,7 @@ grep '<extension ' vk.xml |
 262    VK_EXT_host_query_reset
 266    VK_EXT_index_type_uint8
 268    VK_EXT_extended_dynamic_state
+269    VK_KHR_deferred_host_operations
 270    VK_KHR_pipeline_executable_properties
 277    VK_EXT_shader_demote_to_helper_invocation
 278    VK_NV_device_generated_commands
@@ -477,14 +498,23 @@ grep '<extension ' vk.xml |
 287    VK_EXT_robustness2
 288    VK_EXT_custom_border_color
 290    VK_GOOGLE_user_type
+291    VK_KHR_pipeline_library
 294    VK_KHR_shader_non_semantic_info
 296    VK_EXT_private_data
 298    VK_EXT_pipeline_creation_cache_control
 301    VK_NV_device_diagnostics_config
 302    VK_QCOM_render_pass_store_ops
+327    VK_NV_fragment_shading_rate_enums
 333    VK_EXT_fragment_density_map2
+334    VK_QCOM_rotated_copy_commands
 336    VK_EXT_image_robustness
 338    VK_KHR_copy_commands2
 341    VK_EXT_4444_formats
+346    VK_NV_acquire_winrt_display
 347    VK_EXT_directfb_surface
+348    VK_KHR_ray_tracing_pipeline
+349    VK_KHR_ray_query
+352    VK_VALVE_mutable_descriptor_type
+356    VK_EXT_vertex_attribute_aliasing
+379    VK_QNX_screen_surface
 ```
