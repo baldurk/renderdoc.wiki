@@ -177,6 +177,9 @@ KHR extensions will definitely be implemented at some point, though KHR extensio
 ## KHR Extensions
 
 * `VK_KHR_fragment_shading_rate`
+* `VK_KHR_synchronization2`
+* `VK_KHR_zero_initialize_workgroup_memory`
+* `VK_KHR_workgroup_memory_explicit_layout`
 
 ## KHR Ray tracing extensions
 
@@ -284,7 +287,7 @@ Generate with:
 grep '<extension ' vk.xml |
    sed -e '{s#.*name="\([^"]*\)".*number="\([0-9]*\)".*#\2    \1#g}' |
    sed -e '{s#\<[0-9]\>#00&#g}' | sed -e '{s#\<[0-9][0-9]\>#0&#g}' |
-   grep -Ev 'extension_[0-9]*$' | grep -v RESERVED
+   grep -Ev 'extension_[0-9]*$' | grep -v RESERVED | sort
 ```
 
 
@@ -504,10 +507,13 @@ grep '<extension ' vk.xml |
 298    VK_EXT_pipeline_creation_cache_control
 301    VK_NV_device_diagnostics_config
 302    VK_QCOM_render_pass_store_ops
+315    VK_KHR_synchronization2
+326    VK_KHR_zero_initialize_workgroup_memory
 327    VK_NV_fragment_shading_rate_enums
 333    VK_EXT_fragment_density_map2
 334    VK_QCOM_rotated_copy_commands
 336    VK_EXT_image_robustness
+337    VK_KHR_workgroup_memory_explicit_layout
 338    VK_KHR_copy_commands2
 341    VK_EXT_4444_formats
 346    VK_NV_acquire_winrt_display
