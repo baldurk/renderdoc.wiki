@@ -147,6 +147,7 @@
 * `VK_KHR_surface_protected_capabilities`
 * `VK_KHR_swapchain`
 * `VK_KHR_swapchain_mutable_format`
+* `VK_KHR_synchronization2`
 * `VK_KHR_timeline_semaphore`
 * `VK_KHR_uniform_buffer_standard_layout`
 * `VK_KHR_variable_pointers`
@@ -154,8 +155,10 @@
 * `VK_KHR_wayland_surface`
 * `VK_KHR_win32_keyed_mutex`
 * `VK_KHR_win32_surface`
+* `VK_KHR_workgroup_memory_explicit_layout`
 * `VK_KHR_xcb_surface`
 * `VK_KHR_xlib_surface`
+* `VK_KHR_zero_initialize_workgroup_memory`
 * `VK_MVK_macos_surface`
 * `VK_NV_compute_shader_derivatives`
 * `VK_NV_dedicated_allocation`
@@ -177,9 +180,6 @@ KHR extensions will definitely be implemented at some point, though KHR extensio
 ## KHR Extensions
 
 * `VK_KHR_fragment_shading_rate`
-* `VK_KHR_synchronization2`
-* `VK_KHR_zero_initialize_workgroup_memory`
-* `VK_KHR_workgroup_memory_explicit_layout`
 
 ## KHR Ray tracing extensions
 
