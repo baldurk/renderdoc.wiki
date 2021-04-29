@@ -195,12 +195,17 @@ Ray tracing extensions are now standard and will likely be supported at some poi
 
 * `VK_EXT_4444_formats`
 * `VK_EXT_blend_operation_advanced`
+* `VK_EXT_color_write_enable`
 * `VK_EXT_device_memory_report`
+* `VK_EXT_extended_dynamic_state2`
 * `VK_EXT_external_memory_host`
 * `VK_EXT_fragment_density_map2`
 * `VK_EXT_image_drm_format_modifier`
+* `VK_EXT_provoking_vertex`
 * `VK_EXT_texture_compression_astc_hdr`
 * `VK_EXT_vertex_attribute_aliasing`
+* `VK_EXT_vertex_input_dynamic_state`
+* `VK_EXT_ycbcr_2plane_444_formats`
 
 ## Platform/IHV Extensions
 
@@ -212,10 +217,19 @@ Ray tracing extensions are now standard and will likely be supported at some poi
 * `VK_AMD_shader_info`
 * `VK_AMD_shader_core_properties2`
 
+### Fuschia
+
+* `VK_FUCHSIA_external_memory`
+* `VK_FUCHSIA_external_semaphore`
+
 ### Intel
 
 * `VK_INTEL_shader_integer_functions2`
 * `VK_INTEL_performance_query`
+
+### Mesa
+
+* `VK_MESA_multi_draw`
 
 ### NV
 
@@ -231,6 +245,7 @@ Ray tracing extensions are now standard and will likely be supported at some poi
 * `VK_NV_fragment_coverage_to_color`
 * `VK_NV_fragment_shading_rate_enums`
 * `VK_NV_framebuffer_mixed_samples`
+* `VK_NV_inherited_viewport_scissor`
 * `VK_NV_mesh_shader`
 * `VK_NV_representative_fragment_test`
 * `VK_NV_scissor_exclusive`
@@ -483,6 +498,7 @@ grep '<extension ' vk.xml |
 252    VK_EXT_fragment_shader_interlock
 253    VK_EXT_ycbcr_image_arrays
 254    VK_KHR_uniform_buffer_standard_layout
+255    VK_EXT_provoking_vertex
 256    VK_EXT_full_screen_exclusive
 257    VK_EXT_headless_surface
 258    VK_KHR_buffer_device_address
@@ -495,6 +511,7 @@ grep '<extension ' vk.xml |
 270    VK_KHR_pipeline_executable_properties
 277    VK_EXT_shader_demote_to_helper_invocation
 278    VK_NV_device_generated_commands
+279    VK_NV_inherited_viewport_scissor
 282    VK_EXT_texel_buffer_alignment
 283    VK_QCOM_render_pass_transform
 285    VK_EXT_device_memory_report
@@ -510,6 +527,7 @@ grep '<extension ' vk.xml |
 315    VK_KHR_synchronization2
 326    VK_KHR_zero_initialize_workgroup_memory
 327    VK_NV_fragment_shading_rate_enums
+331    VK_EXT_ycbcr_2plane_444_formats
 333    VK_EXT_fragment_density_map2
 334    VK_QCOM_rotated_copy_commands
 336    VK_EXT_image_robustness
@@ -521,6 +539,12 @@ grep '<extension ' vk.xml |
 348    VK_KHR_ray_tracing_pipeline
 349    VK_KHR_ray_query
 352    VK_VALVE_mutable_descriptor_type
+353    VK_EXT_vertex_input_dynamic_state
 356    VK_EXT_vertex_attribute_aliasing
+365    VK_FUCHSIA_external_memory
+366    VK_FUCHSIA_external_semaphore
+378    VK_EXT_extended_dynamic_state2
 379    VK_QNX_screen_surface
+382    VK_EXT_color_write_enable
+393    VK_MESA_multi_draw
 ```
