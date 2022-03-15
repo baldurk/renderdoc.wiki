@@ -1,1 +1,0 @@
-Autotesting has been implemented using the python replay API and can be found in the /util/test folder in the repository.
