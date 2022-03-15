@@ -1,1 +1,0 @@
-This list has moved into a file in the repository which will be up to date with the code: [renderdoc/driver/vulkan/extension_support.md](../../blob/v1.x/renderdoc/driver/vulkan/extension_support.md)
