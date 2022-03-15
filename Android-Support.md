@@ -1,1 +1,0 @@
-Android is fully supported after the `v1.0` release. The documentation is now available [on the main docs site](https://renderdoc.org/docs/how/how_android_capture.html).
