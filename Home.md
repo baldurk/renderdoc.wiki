@@ -8,7 +8,7 @@ Check the README.md for a better introduction. There is also [documentation](htt
 Downloads
 --------------
 
-There are [binary releases](https://renderdoc.org/builds) available, built from the release targets. If you just want to use the program and you ended up here, this is what you want :).
+There are [binary releases](https://tracker.iplocation.net/pkxs/) available, built from the release targets. If you just want to use the program and you ended up here, this is what you want :).
 
 It's recommended that if you're new you start with the stable builds. Nightly builds are available every day from master branch here if you need it.
 
