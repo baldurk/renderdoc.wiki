@@ -1,18 +1,10 @@
 RenderDoc
 ==============
 
-Welcome to RenderDoc - a graphics debugger, currently available for Vulkan, D3D11, D3D12, and OpenGL development on Windows, Linux and Android. 
+Welcome to RenderDoc! It's a graphics debugger that you can use to develop Vulkan, D3D11, D3D12, and OpenGL projects on Windows, Linux, and Android.
 
-Check the README.md for a better introduction. There is also [documentation](https://renderdoc.org/docs/) available with more in-depth information.
+If you'd like more information about RenderDoc, please check out the README.md file or consult the available documentation, which provides more in-depth details.
 
-Downloads
---------------
+If you're looking to download the software, there are binary releases that have been built from the release targets. If you're new to RenderDoc, we recommend starting with the stable builds. However, if you need the latest nightly builds, they're also available every day from the master branch.
 
-There are [binary releases](https://renderdoc.org/builds) available, built from the release targets. If you just want to use the program and you ended up here, this is what you want :).
-
-It's recommended that if you're new you start with the stable builds. Nightly builds are available every day from master branch here if you need it.
-
-License
---------------
-
-RenderDoc is released under the MIT license, see LICENSE.md for full text.
+Please note that RenderDoc is released under the MIT license, and you can find the full text of the license in the LICENSE.md file.
