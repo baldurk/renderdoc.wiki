@@ -14,12 +14,11 @@ The D3D11 and D3D12 disassembly requires a DLL from the AMD driver package which
 
 To obtain the DLL, follow these steps:
 
-1. Download the latest AMD driver package for Windows 10 from http://support.amd.com - the latest at time of writing is [20.4.1 here](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-22-2-3). If you download the installer for windows 7 you'll need to uncompress the DLL with `expand`, so avoid that.
-2. Then run the exe which will self-extract to somewhere temporary on your computer.
-3. The rest of the installer may fail if it does not detect AMD hardware on your machine, this is fine. Go to the extracted folder.
-4. Inside the folder under `Config/` read the license agreement and ensure you agree to it.
-5. Go inside `Packages/Drivers/Display/` and keep going down until you find the set of dlls. Currently this is under `Packages/Drivers/Display/WT6A_INF/B376966`.
-6. Copy `atidxx64.dll` (or if you're running a 32-bit build of RenderDoc then `atidxx32.dll`) and place it next to `amdspv.exe` in your plugins folder. For an installed or extracted build of RenderDoc this is in `plugins/amd/isa/` in the root folder, or if you are compiling locally it will be wherever you have the plugins folder.
+1. Download the latest AMD driver package for Windows 10 from http://support.amd.com - the latest at time of writing is [24.12.1 here](https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-24-12-1.html).
+2. Use a program like [7-zip](https://7-zip.org/) to extract the contents of the exe to somewhere temporary on your computer.
+4. Read the linked [End User License Agreement](https://www.amd.com/en/resources/support-articles/amd-software-eula.html) from the download page and ensure you agree to it.
+5. Go inside `Packages/Drivers/Display/` and keep going down until you find the set of dlls. Currently this is under `Packages/Drivers/Display/WT6A_INF/B409877`.
+6. Copy `amdxx64.dll` (or if you're running a 32-bit build of RenderDoc then `amdxx32.dll`) and place it next to `amdspv.exe` in your plugins folder. For an installed or extracted build of RenderDoc this is in `plugins/amd/isa/` in the root folder, or if you are compiling locally it will be wherever you have the plugins folder.
 
 # Local builds
 
